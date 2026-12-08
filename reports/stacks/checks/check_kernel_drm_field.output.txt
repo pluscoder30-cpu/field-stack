@@ -1,0 +1,55 @@
+[PASS] GEM handle is 256-bit hex 6776890919a64a63…
+[PASS] GEM size/name 
+[PASS] GEM read round-trip by address 
+[PASS] GEM read slice 
+[PASS] GEM write lands new handle 
+[PASS] original GEM unchanged after write 
+[PASS] from_address resolves same GEM 
+[PASS] GEM read out of bounds raises 
+[PASS] oversize GEM create raises 
+[PASS] zero-filled GEM 
+[PASS] placement record kind 
+[PASS] placement record names the address 
+[PASS] placement has no tiers 
+[PASS] libdrm-style record address equals kernel GEM handle 
+[PASS] address from libdrm-style record resolves kernel-side 
+[PASS] KMS handle is 256-bit hex 
+[PASS] connector count 3
+[PASS] connector 1 declared 
+[PASS] connector 1 modes 
+[PASS] connector 2 mode res 
+[PASS] encoder ids 
+[PASS] crtc count/values 
+[PASS] plane types 
+[PASS] get_plane 
+[PASS] resources keys 
+[PASS] unknown connector raises 
+[PASS] commit handle is 256-bit hex 
+[PASS] commit record kind 
+[PASS] commit names the KMS address 
+[PASS] commit properties in order 
+[PASS] commit property values in order 
+[PASS] commit resolves by address unchanged 
+[PASS] fence seqnos 
+[PASS] fence ordering: f2 after f1's address 
+[PASS] fence signalled states 
+[PASS] fence resolves by address 
+[PASS] fence wait = resolution 
+[PASS] signalling lands new record, signalled 
+[PASS] original fence unchanged after signal 
+[PASS] syncobj record 
+[PASS] dispatch gem within 356 {'unit': 109, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch gem hand-computed 
+[PASS] dispatch kms within 356 {'unit': 230, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch kms hand-computed 
+[PASS] dispatch commit within 356 {'unit': 219, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch commit hand-computed 
+[PASS] dispatch fence within 356 {'unit': 332, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch fence hand-computed 
+[PASS] persistence gate: fresh process resolves GEM unchanged b'GEMDATA!'
+['MODE_ID', 'FB_ID', 'CRTC_ID']
+2
+[PASS] persistence gate: commit order survives 
+[PASS] persistence gate: fence record survives 
+
+RESULT: ALL PASS

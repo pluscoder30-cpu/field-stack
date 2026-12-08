@@ -1,0 +1,28 @@
+[PASS] plan address is 256-bit hex c9935a0a62b04333…
+[PASS] plan record names kind/shape/direction/normalization none (FFTW unnormalized convention)
+[PASS] plan re-resolves from its address 
+[PASS] direction constants match FFTW 
+[PASS] bad direction raises 
+[PASS] bad size raises 
+[PASS] delta -> all-ones [(1+0j), (1+0j), (1+0j), (1+0j)]
+[PASS] constant -> DC delta 
+[PASS] known 4-point DFT [(10+0j), (-2.0000000000000004+1.9999999999999996j), (-2-9.797174393178826e-16j), (-1.9999999999999982-2.000000000000001j)]
+[PASS] round trip = n*x [(4.000000000000002-2.220446049250313e-15j), (8-1.1102230246251565e-15j), (11.999999999999998-4.440892098500626e-16j), (16+1.1102230246251565e-15j)]
+[PASS] backward delta -> all-ones 
+[PASS] 2-D DFT hand-computed [[(10+0j), (-2-7.347880794884119e-16j)], [(-4-8.572527594031472e-16j), 3.67394039744206e-16j]]
+[PASS] 2-D round trip = (n0*n1)*x 
+[PASS] 2-D delta -> all-ones 
+[PASS] r2c output length n//2+1 3
+[PASS] r2c values = first half of DFT [(10+0j), (-2.0000000000000004+1.9999999999999996j), (-2-9.797174393178826e-16j)]
+[PASS] r2c plan encoding is float64 in / complex128 out 
+[PASS] r2c refuses complex input 
+[PASS] execute by address matches execute by values 
+[PASS] encoding gate: DFT plan refuses float64 payload (no promotion) 
+[PASS] shape gate: wrong-size payload refused 
+[PASS] size gate: wrong number of values refused 
+[PASS] dispatch resolves within the 356 {'unit': 78, 'kind': 'field_core', 'of_total': 356}
+[PASS] each plan/input/output lands its own address 
+[PASS] persistence gate: fresh process resolves plan + output unchanged dft_1d (4,) -1
+[(10.0, 0.0), (-2.0, 2.0), (-2.0, -0.0), (-2.0, -2.0)]
+
+RESULT: ALL PASS

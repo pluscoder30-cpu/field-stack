@@ -1,0 +1,32 @@
+[PASS] arena max_concurrency is the 356 constitution 356
+[PASS] arena info reports 4+96+256 {'field_gpu': 4, 'field_core': 96, 'field_aux': 256}
+[PASS] parallel_for squares 0..10 [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+[PASS] parallel_for offset range 3..8 
+[PASS] parallel_for empty range 
+[PASS] parallel_for reversed range raises 
+[PASS] parallel_for bad grainsize raises 
+[PASS] grainsize=3 chunks over 0..10 [(0, 3), (3, 6), (6, 9), (9, 10)]
+[PASS] chunks cover the range exactly once (union, no overlap) 
+[PASS] default grainsize: at most one chunk per field unit 334 chunks
+[PASS] default grainsize: 0..1000 covered exactly once 
+[PASS] every chunk address is 256-bit hex 
+[PASS] every chunk dispatches inside the 356 
+[PASS] each chunk lands its own address 
+[PASS] arena dispatch log records every dispatch 
+[PASS] parallel_reduce sum 1..100 = 5050 
+[PASS] parallel_reduce sum, grainsize=7, same answer 
+[PASS] parallel_reduce product 1..5 = 120 
+[PASS] parallel_reduce max 
+[PASS] parallel_reduce empty gives identity 
+[PASS] parallel_scan prefix sums [1..5] 
+[PASS] parallel_scan prefix sums, grainsize=2, same answer 
+[PASS] parallel_scan prefix products 
+[PASS] parallel_scan empty 
+[PASS] task_group runs in recorded order 
+[PASS] task_group results by name {'first': 10, 'second': 20, 'third': 30}
+[PASS] task_group run record landed 
+[PASS] task_group record resolves with order + results 
+[PASS] persistence gate: fresh process resolves result address unchanged [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]
+[PASS] persistence gate: dispatch of the same address is stable across processes {'unit': 73, 'kind': 'field_core', 'of_total': 356}
+
+RESULT: ALL PASS

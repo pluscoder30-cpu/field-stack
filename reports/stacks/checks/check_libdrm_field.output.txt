@@ -1,0 +1,31 @@
+[PASS] buffer handle is 256-bit hex 5dfb77f23282479f…
+[PASS] buffer size/name 
+[PASS] buffer read round-trip 
+[PASS] buffer read slice 
+[PASS] buffer map=resolve 
+[PASS] buffer write lands new handle AxyDEFGH
+[PASS] original unchanged after write 
+[PASS] from_address resolves same 
+[PASS] read out of bounds raises 
+[PASS] oversize create raises 
+[PASS] zero-filled buffer 
+[PASS] prime token is the address 
+[PASS] prime import shares address 
+[PASS] prime import reads same bytes 
+[PASS] prime import by raw address 
+[PASS] display handle is 256-bit hex 
+[PASS] connector count 3
+[PASS] connector 1 declared 
+[PASS] connector 1 modes 
+[PASS] connector 2 mode res 
+[PASS] encoder count/ids 
+[PASS] crtc count/values 
+[PASS] plane count/types 
+[PASS] resources keys 
+[PASS] unknown connector raises 
+[PASS] custom declared display 
+[PASS] dispatch buffer within 356 {'unit': 306, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch display within 356 {'unit': 67, 'kind': 'field_core', 'of_total': 356}
+[PASS] persistence gate: fresh process resolves same address unchanged b'ABCDEFGH'
+
+RESULT: ALL PASS

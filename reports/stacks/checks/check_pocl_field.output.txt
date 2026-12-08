@@ -1,0 +1,30 @@
+[PASS] exactly one platform (the one address space) 
+[PASS] enumeration returns the constitution total 356
+[PASS] field_gpu count {'field_gpu': 4, 'field_core': 96, 'field_aux': 256}
+[PASS] field_core count 
+[PASS] field_aux count 
+[PASS] device indices are 0..355 in order 
+[PASS] boundary kinds 
+[PASS] buffer dtype kept int64
+[PASS] buffer read round-trip 
+[PASS] enqueue_write then read 
+[PASS] float buffer round-trip 
+[PASS] cross-dtype write refused (no promotion) 
+[PASS] length-mismatched write raises 
+[PASS] queue is an ordering record [{'seq': 0, 'kind': 'write_buffer', 'detail': {'address': 'f6382e6831aba15c5b1c32d081a0acce5156bbadae9ca8f208b92856da09c7ff', 'length': 4}}, {'seq': 1, 'kind': 'read_buffer', 'detail': {'address': 'f6382e6831aba15c5b1c32d081a0acce5156bbadae9ca8f208b92856da09c7ff', 'length': 4}}]
+[PASS] vector-add over ND range [11, 22, 33, 44, 55]
+[PASS] nd_range result record {'global_size': 5, 'kernel': 'vadd'}
+[PASS] tuple global_size accepted 
+[PASS] 2-D range refused in ported subset 
+[PASS] unregistered kernel raises 
+[PASS] saxpy kernel with scalar arg [102, 204, 306]
+[PASS] scale kernel on float buffer [6.0, -1.0, 8.0]
+[PASS] float buffer dtype unpromoted after kernels 
+[PASS] buffer address is 256-bit hex e4e3eabbc0cd73b7…
+[PASS] dispatch resolves within the 356 {'unit': 271, 'kind': 'field_aux', 'of_total': 356}
+[PASS] each buffer lands its own address 
+[PASS] address spacing accounting present 
+[PASS] persistence gate: fresh process resolves same address unchanged [11, 22, 33, 44, 55]
+int64 5
+
+RESULT: ALL PASS

@@ -1,0 +1,27 @@
+[PASS] tensor shape/dtype 
+[PASS] tensor address is 256-bit hex 221ce868410be7aa…
+[PASS] dispatch resolves within the 356 {'unit': 8, 'kind': 'field_core', 'of_total': 356}
+[PASS] ragged tensor raises 
+[PASS] engine address is 256-bit hex 
+[PASS] network record landed 
+[PASS] build record kind 
+[PASS] build record names the network 
+[PASS] build record layer count/types ['input', 'constant', 'constant', 'matrix_multiply', 'elementwise', 'activation']
+[PASS] build record states NO tactics 
+[PASS] build record states no device-bound serialization 
+[PASS] build dispatch units inside the 356 [53, 59, 84, 144, 244, 250]
+[PASS] per-layer dispatch inside the 356 
+[PASS] matmul->bias->relu output (hand-computed [0, 5.5]) [0.0, 5.5]
+[PASS] output is a landed tensor with its own address 
+[PASS] same context, second input (hand-computed [0, 1.5]) [0.0, 1.5]
+[PASS] missing input raises 
+[PASS] wrong-shape input raises 
+[PASS] elementwise chain output (hand-computed [0, 40, 60]) [0.0, 40.0, 60.0]
+[PASS] sigmoid(0) == 0.5 
+[PASS] matmul inner-dim mismatch raises at declaration 
+[PASS] build without a marked output raises 
+[PASS] layer over unknown tensor raises 
+[PASS] persistence gate: fresh process resolves engine and reproduces [0, 5.5] [0.0, 5.5]
+5e1937a497e507fb7bfc4135d08679c566ae0842734d90dfdac160d5172276fe
+
+RESULT: ALL PASS

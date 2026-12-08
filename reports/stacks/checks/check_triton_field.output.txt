@@ -1,0 +1,25 @@
+[PASS] vector-add grid result [11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121, 132]
+[PASS] launch report {'grid': (3,), 'programs': 3}
+[PASS] kernel registered 
+[PASS] direct call raises 
+[PASS] masked edge result [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]
+[PASS] masked load other=0 fills lanes 
+[PASS] unmasked OOB load raises 
+[PASS] scale kernel x3 [3, 6, 9, 12, 15, 18, 21, 24]
+[PASS] reduction sum 1..8 = 36 [36]
+[PASS] reduction max = 8 
+[PASS] reduction min = 1 
+[PASS] float scale result [1.5, 4.5, 7.5, 10.5]
+[PASS] float encoding kept 
+[PASS] int encoding kept 
+[PASS] program_id 2-D grid [0, 1, 2, 100, 101, 102]
+[PASS] num_programs outside launch is 1 
+[PASS] autotuned kernel result (first config) [6, 7, 8, 9]
+[PASS] autotune registry note landed {'chosen': 0, 'configs': [{'BLOCK': 4}, {'BLOCK': 8}], 'kernel': 'vec_add_tuned'
+[PASS] field address is 256-bit hex 1d37ddbc442ab7f7…
+[PASS] dispatch resolves within the 356 {'unit': 256, 'kind': 'field_aux', 'of_total': 356}
+[PASS] each payload lands its own address 
+[PASS] persistence gate: fresh process resolves same address unchanged [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+int64 12
+
+RESULT: ALL PASS

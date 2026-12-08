@@ -1,0 +1,38 @@
+[PASS] exactly one driver 
+[PASS] enumeration returns the constitution total 356
+[PASS] dispatch-kind counts gpu/core/aux = 4/96/256 {'gpu': 4, 'core': 96, 'aux': 256}
+[PASS] kind counts match field-layer constants 
+[PASS] declared dispatch kinds table 
+[PASS] device indices are 0..355 in order 
+[PASS] boundary kinds 
+[PASS] command-queue groups are dispatch kinds, not hardware engines [{'ordinal': 0, 'dispatch_kind': 'gpu', 'count': 4, 'flags': ['compute']}, {'ordinal': 1, 'dispatch_kind': 'core', 'count': 96, 'flags': ['copy']}, {'ordinal': 2, 'dispatch_kind': 'aux', 'count': 256, 'flags': ['link']}]
+[PASS] context record landed and resolves {'record': 'context', 'driver': 'Field Driver', 'units_total': 356}
+[PASS] context address is 256-bit hex 
+[PASS] alloc kinds recorded as labels only 
+[PASS] each allocation lands its own address 
+[PASS] all three addresses are 256-bit hex 
+[PASS] identical round-trip bytes, device 
+[PASS] identical round-trip bytes, host 
+[PASS] identical round-trip bytes, shared 
+[PASS] landed payloads are byte-identical across the three kinds (one space) 
+[PASS] all three live in the same space object 
+[PASS] size-only allocation is zero-filled 
+[PASS] ze_mem_free is a label record; payload still resolvable 
+[PASS] append after close refused 
+[PASS] vector-add via command list, hand-computed [11, 22, 33, 44, 55]
+[PASS] execution result record [{'kernel': 'vadd', 'global_size': 5, 'dispatch_kind': 'gpu'}]
+[PASS] queue is an ordering record 
+[PASS] unregistered kernel raises 
+[PASS] bad dispatch kind refused 
+[PASS] two launches execute in append order [22, 44, 66, 88, 110]
+[PASS] command list records preserve order 
+[PASS] memory copy record executes in the one space 
+[PASS] saxpy with scalar arg on aux dispatch kind [102, 204, 306]
+[PASS] cross-dtype write refused (no promotion) 
+[PASS] dispatch resolves within the 356 {'unit': 130, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch matches hand computation int(address[:8],16) % 356 
+[PASS] address spacing accounting present 
+[PASS] persistence gate: fresh process resolves same address unchanged [11, 22, 33, 44, 55]
+int64 5
+
+RESULT: ALL PASS

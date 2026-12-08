@@ -1,0 +1,47 @@
+[PASS] tensor shape/dtype float32
+[PASS] tensor tolist 
+[PASS] tensor address is 256-bit hex d1ae818de4b346c4…
+[PASS] dispatch resolves within the 356 {'unit': 53, 'kind': 'field_core', 'of_total': 356}
+[PASS] each tensor lands its own address 
+[PASS] ragged raises 
+[PASS] non-fp32 dtype refused (no promotion) 
+[PASS] add 
+[PASS] subtract 
+[PASS] multiply 
+[PASS] divide 
+[PASS] maximum 
+[PASS] minimum 
+[PASS] binary shape mismatch raises 
+[PASS] binary result lands new address 
+[PASS] clamp 
+[PASS] clamp bad range raises 
+[PASS] sigmoid 
+[PASS] tanh 
+[PASS] fully_connected with bias [[24.0, 52.0]]
+[PASS] fully_connected shape 
+[PASS] fully_connected batch no bias 
+[PASS] fully_connected inner mismatch raises 
+[PASS] fully_connected bias shape raises 
+[PASS] pooling input shape 
+[PASS] average_pooling_2d 2x2 
+[PASS] max_pooling_2d 2x2 
+[PASS] average_pooling_2d channels 
+[PASS] max_pooling_2d channels 
+[PASS] max_pooling_2d stride 2 
+[PASS] average_pooling_2d stride 2 
+[PASS] pooling output shape 
+[PASS] pooling kernel too large raises 
+[PASS] global_average_pooling 
+[PASS] global_average_pooling channels 
+[PASS] subgraph end-to-end output [[10.0, 3.0]]
+[PASS] subgraph node count/order 
+[PASS] subgraph node wiring 
+[PASS] subgraph clamp params recorded 
+[PASS] subgraph record landed at 256-bit address 
+[PASS] subgraph record resolves to same nodes 
+[PASS] subgraph unknown op raises 
+[PASS] persistence gate: fresh process resolves same address unchanged [[1.0, 2.0], [3.0, 4.0]]
+float32 (2, 2)
+370bf843f4f518e11dc424cea510d7911f1e70f7ac8182eefa84ebd5334915fd
+
+RESULT: ALL PASS

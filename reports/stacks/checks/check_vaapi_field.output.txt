@@ -1,0 +1,38 @@
+[PASS] profile enumeration = declared set, in order 11
+[PASS] H264Main entrypoints declared 
+[PASS] VP9 decode-only declared 
+[PASS] JPEG entrypoints declared 
+[PASS] None profile = VideoProc only 
+[PASS] undeclared profile raises 
+[PASS] declared set matches module data 
+[PASS] display wraps the field space 
+[PASS] config address is 256-bit hex 
+[PASS] config record round-trip 
+[PASS] config rejects undeclared entrypoint 
+[PASS] surface address is 256-bit hex 
+[PASS] surface header keeps declared dims/format {'data_length': 10, 'format': 'NV12', 'height': 1080, 'kind': 'va_surface', 'width': 1920}
+[PASS] surface data round-trip 
+[PASS] surface resolves by address unchanged 
+[PASS] second format kept, not promoted 
+[PASS] buffer data round-trip 
+[PASS] buffer type kept on record 
+[PASS] context record 
+[PASS] dispatch record kind/operation 
+[PASS] dispatch steps in order ['begin_picture', 'render_picture', 'render_picture', 'end_picture']
+[PASS] dispatch buffers in render order 
+[PASS] dispatch names target + context 
+[PASS] declared output resolvable (stand-in) 
+[PASS] encode dispatch names encode 
+[PASS] dispatch config within 356 {'unit': 81, 'kind': 'field_core', 'of_total': 356}
+[PASS] dispatch config hand-computed 
+[PASS] dispatch surface within 356 {'unit': 78, 'kind': 'field_core', 'of_total': 356}
+[PASS] dispatch surface hand-computed 
+[PASS] dispatch dispatch within 356 {'unit': 0, 'kind': 'field_gpu', 'of_total': 356}
+[PASS] dispatch dispatch hand-computed 
+[PASS] persistence gate: surface resolves unchanged in fresh process b'FRAMEBYTES'
+decode
+end_picture
+[PASS] persistence gate: dispatch operation survives 
+[PASS] persistence gate: step order survives 
+
+RESULT: ALL PASS

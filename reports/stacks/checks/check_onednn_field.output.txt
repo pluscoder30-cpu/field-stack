@@ -1,0 +1,56 @@
+[PASS] tensor shape/dtype/layout 
+[PASS] tensor tolist 
+[PASS] tensor address is 256-bit hex fc6d38afe24c8879…
+[PASS] dispatch resolves within the 356 {'unit': 139, 'kind': 'field_aux', 'of_total': 356}
+[PASS] engine is the field space record 
+[PASS] stream ordering record 
+[PASS] stream log landed and resolves 
+[PASS] unsupported dtype refused (no promotion) 
+[PASS] ragged raises 
+[PASS] matmul 2-D [[19.0, 22.0], [43.0, 50.0]]
+[PASS] matmul result lands new address 
+[PASS] matmul inner mismatch raises 
+[PASS] matmul batched 3-D 
+[PASS] inner_product with bias [[24.0, 52.0]]
+[PASS] inner_product no bias 
+[PASS] inner_product mismatch raises 
+[PASS] relu 
+[PASS] eltwise generic relu 
+[PASS] sigmoid 
+[PASS] tanh 
+[PASS] eltwise unknown alg raises 
+[PASS] convolution diagonal kernel [[[[6.0, 8.0], [12.0, 14.0]]]]
+[PASS] convolution output shape 
+[PASS] convolution with bias +10 
+[PASS] convolution stride 2 
+[PASS] convolution padding 
+[PASS] convolution channel mismatch raises 
+[PASS] max_pooling 2x2 
+[PASS] avg_pooling 2x2 
+[PASS] max_pooling stride 2 
+[PASS] avg_pooling stride 2 
+[PASS] pooling kernel too large raises 
+[PASS] softmax uniform 
+[PASS] softmax known values 
+[PASS] softmax 2-D rows sum to 1 
+[PASS] softmax axis 0 
+[PASS] softmax bad axis raises 
+[PASS] sum_tensors scaled 
+[PASS] sum_tensors layout mismatch raises (no silent reorder) 
+[PASS] reduction_sum all 
+[PASS] reduction_sum axis 0 
+[PASS] reduction_sum axis 1 
+[PASS] reduction_sum bad axis raises 
+[PASS] descriptor landed at 256-bit address 
+[PASS] descriptor record round-trip {'op': 'convolution', 'shapes': {'src': [1, 1, 3, 3], 'weights': [1, 1, 2, 2], '
+[PASS] reorder values unchanged 
+[PASS] reorder carries new layout header 
+[PASS] reorder lands new address 
+[PASS] reorder record round-trip {'op': 'reorder', 'src': '3db7a681a05d2a473f7a76f3f5e42494de2d20f8ccd8163e65ac42
+[PASS] int32 payload keeps its encoding 
+[PASS] mixed dtype sum raises (no promotion) 
+[PASS] persistence gate: fresh process resolves same address unchanged [[1.0, 2.0], [3.0, 4.0]]
+float32 (2, 2) ab
+87351309aebc4f6c51aaeea5ec9fda1d6f7b1c81003a3952a6abaf5a95bc9d92
+
+RESULT: ALL PASS

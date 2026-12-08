@@ -1,0 +1,27 @@
+[PASS] registry contains exactly one target ['field-constitution']
+[PASS] target triple-like name field356-holographic-field
+[PASS] target unit counts are the constitution 4/96/256 
+[PASS] target pointer is a 256-bit field address 
+[PASS] a per-vendor target name is refused (no X86/AArch64/...) 
+[PASS] payloads land with distinct 256-bit addresses 
+[PASS] (a+b)*c = (7+5)*3 = 36 by hand {'x': 7, 'y': 5, 'z': 3, 't': 12, 'r': 36}
+[PASS] intermediate addend t = 12 by hand 
+[PASS] loaded values match the payloads 
+[PASS] store landed a payload that resolves to [36] 
+[PASS] load/store round-trip: stored 36 loads back as 36 
+[PASS] load with index=1 of [10,20,30] = 20 
+[PASS] plan covers every op exactly once 6
+[PASS] module record landed with a 256-bit address 
+[PASS] plan units are (base+i)%356 by address dispatch [282, 283, 284, 285, 286, 287]
+[PASS] every plan unit inside the 356 
+[PASS] plan kinds follow the hand-stated boundaries 
+[PASS] plan ops in module order 
+[PASS] chain: 36 - 4 = 32 by hand 
+[PASS] chain: 32 * 4 = 128 by hand {'w': 36, 'k': 4, 's': 32, 'out': 128}
+[PASS] chain final store resolves to [128] 
+[PASS] unknown target/op surfaces stay refused 
+[PASS] persistence gate: fresh process reads the module record back unchanged 36 [36]
+['load', 'load', 'load', 'add', 'mul', 'store']
+[PASS] persistence gate: fresh process re-executes to 36 and resolves [36] 36 [36]
+
+RESULT: ALL PASS

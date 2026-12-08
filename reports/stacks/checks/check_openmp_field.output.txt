@@ -1,0 +1,45 @@
+[PASS] omp_get_num_threads is 356 
+[PASS] omp_get_max_threads is 356 
+[PASS] omp_get_num_procs is 356 (no host probing) 
+[PASS] constitution split 4/96/256 
+[PASS] payload round-trip 
+[PASS] payload dtype int int64
+[PASS] payload address is 256-bit hex 4db59d2cebdc9058…
+[PASS] float payload round-trip 
+[PASS] each payload lands its own address 
+[PASS] non-numeric element refused 
+[PASS] omp_get_thread_num resolves from address 56
+[PASS] thread num inside the 356 
+[PASS] thread kind matches hand-stated boundaries field_core
+[PASS] dispatch unit dict {'unit': 56, 'kind': 'field_core', 'of_total': 356}
+[PASS] small partition: consecutive units from the base, singletons in order [{'unit': 56, 'kind': 'field_core', 'indices': [0]}, {'unit': 57, 'kind': 'field_core', 'indices': [1]}, {'unit': 58, 'kind': 'field_core', 'indices': [2]}, {'unit': 59, 'kind': 'field_core', 'indices': [3]}, {'unit': 60, 'kind': 'field_core', 'indices': [4]}]
+[PASS] small partition kinds follow the boundaries 
+[PASS] assignment_for_index agrees with the partition 
+[PASS] 720-item partition covers every index exactly once (no overlap/gap) 
+[PASS] 720-item partition reaches all 356 units 356
+[PASS] all three dispatch kinds reachable in the partition 
+[PASS] 720-item partition loads: first 8 units x3, remaining x2 
+[PASS] empty partition is empty 
+[PASS] negative partition raises 
+[PASS] parallel-for doubling [2, 4, 6, 8, 10, 12]
+[PASS] parallel-for result is a new landed payload 
+[PASS] parallel-for partition matches partition_indices 
+[PASS] parallel-for passes the index [10, 11, 12]
+[PASS] parallel-for over a plain list lands it first 
+[PASS] reduction sum 1..10 = 55 55
+[PASS] reduction prod 1..5 = 120 
+[PASS] reduction min/max 
+[PASS] reduction with (callable, identity) 
+[PASS] reduction sum of empty is the identity 0 
+[PASS] reduction min of empty raises 
+[PASS] unknown reduction raises 
+[PASS] section records keep names and order 
+[PASS] section results 
+[PASS] each section lands its own address 
+[PASS] section dispatch inside the 356 with hand-stated kind 
+[PASS] section record as_dict 
+[PASS] persistence gate: fresh process resolves same address unchanged [2, 4, 6, 8, 10, 12]
+int64 6 118
+[PASS] persistence gate: dispatch is stable across processes int64 6 118
+
+RESULT: ALL PASS

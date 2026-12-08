@@ -1,0 +1,52 @@
+[PASS] screen handle is 256-bit hex 7dfbdad40f93e0df…
+[PASS] cap field_units_total 
+[PASS] cap field_gpu_units 
+[PASS] cap field_core_units 
+[PASS] cap field_aux_units 
+[PASS] cap constitution sums 
+[PASS] cap address_bits 
+[PASS] cap address_spacing 24KB/TB 
+[PASS] unknown cap raises 
+[PASS] caps dict matches 
+[PASS] format R8G8B8A8_UNORM supported 
+[PASS] format R32_FLOAT supported 
+[PASS] undeclared format unsupported 
+[PASS] declared formats list 
+[PASS] buffer handle is 256-bit hex 
+[PASS] buffer kind/size/format 
+[PASS] buffer read round-trip 
+[PASS] from_address resolves same 
+[PASS] zero-filled buffer 
+[PASS] texture size from format bpp 16
+[PASS] texture dims/format kept 
+[PASS] texture data round-trip 
+[PASS] bad format buffer raises 
+[PASS] oversize buffer data raises 
+[PASS] texture data size mismatch raises 
+[PASS] transfer data is resolved payload 
+[PASS] modified unmap lands new address zbcdef
+[PASS] original unchanged after unmap 
+[PASS] format kept through transfer 
+[PASS] unmodified unmap returns same resource 
+[PASS] context handle is 256-bit hex 
+[PASS] draw op name recorded 
+[PASS] draw input address recorded 
+[PASS] draw output address recorded 
+[PASS] draw effect hand-computed b'\x01\x02\x03\x00'
+[PASS] draw format not promoted 
+[PASS] draw dispatch within 356 {'kind': 'field_aux', 'of_total': 356, 'unit': 354}
+[PASS] draw on texture keeps dims 
+[PASS] unregistered op raises 
+[PASS] size-changing op raises 
+[PASS] fence seq monotonic 1,2
+[PASS] fence ordering read from records 
+[PASS] fence signaled (record landed) 
+[PASS] fence handle is 256-bit hex 
+[PASS] dispatch screen within 356 {'unit': 116, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch context within 356 {'unit': 336, 'kind': 'field_aux', 'of_total': 356}
+[PASS] dispatch buffer within 356 {'unit': 83, 'kind': 'field_core', 'of_total': 356}
+[PASS] dispatch texture within 356 {'unit': 215, 'kind': 'field_aux', 'of_total': 356}
+[PASS] persistence gate: buffer resolved unchanged in fresh process b'abcdef' | b'\x01\x02\x03\x00'
+[PASS] persistence gate: draw output resolved unchanged in fresh process 
+
+RESULT: ALL PASS

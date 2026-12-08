@@ -1,0 +1,34 @@
+[PASS] constitution total 356
+[PASS] constitution split 
+[PASS] instance creation 
+[PASS] instance binds one space 
+[PASS] enumeration count is 356 356
+[PASS] enumeration split 4/96/256 gpu=4 core=96 aux=256
+[PASS] enumeration indices 0..355 
+[PASS] properties of unit 0 {'device_name': 'field-unit-0', 'device_type': 'field_gpu', 'unit': 0, 'of_total': 356, 'api': 'field'}
+[PASS] properties of unit 355 
+[PASS] device creation binds physical unit 
+[PASS] queue family is the one field family 
+[PASS] hardware-engine queue family raises 
+[PASS] buffer size 34
+[PASS] device address IS the field address 7e81298f26108f91…
+[PASS] buffer resolve round-trip 
+[PASS] device resolve by address 
+[PASS] size-only buffer lands zeroed 
+[PASS] size/payload mismatch raises 
+[PASS] each buffer lands its own address 
+[PASS] dispatch table has exactly the ported entry points ['vkCreateBuffer', 'vkCreateDevice', 'vkCreateInstance', 'vkDestroyBuffer', 'vkDestroyDevice', 'vkDestroyInstance', 'vkEnumeratePhysicalDevices', 'vkGetBufferDeviceAddress', 'vkGetDeviceProcAddr', 'vkGetDeviceQueue', 'vkGetInstanceProcAddr', 'vkGetPhysicalDeviceProperties', 'vkQueueSubmit']
+[PASS] vkGetInstanceProcAddr resolves ported name 
+[PASS] vkGetDeviceProcAddr resolves ported name 
+[PASS] unported name resolves to None (not forwarded to any driver) 
+[PASS] call through the dispatch table works 
+[PASS] buffer dispatch within the 356 {'unit': 319, 'kind': 'field_aux', 'of_total': 356}
+[PASS] queue submit lands + dispatches {'unit': 33, 'kind': 'field_core', 'of_total': 356}
+[PASS] enabling unregistered layer raises 
+[PASS] enabled layers list 
+[PASS] hook fired on buffer landing [('buffer_land', 'hooked-buffer', '9d40215041920b55efc0fd9f251b3b2d2768bcd84a2085ddc4523d36f20cc31a')]
+[PASS] destroyed buffer read raises 
+[PASS] persistence gate: fresh process resolves same address unchanged b'vulkan-loader field buffer payload'
+check-buffer 34 True
+
+RESULT: ALL PASS

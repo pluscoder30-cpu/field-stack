@@ -1,0 +1,30 @@
+[PASS] default queue is a record 
+[PASS] buffer handle address is 256-bit hex 
+[PASS] usm handle address is 256-bit hex 
+[PASS] both styles land their own addresses 
+[PASS] handle styles are recorded 
+[PASS] axpy buffer style 
+[PASS] axpy usm style 
+[PASS] axpy: two models collapse (identical results) 
+[PASS] usm event record complete 
+[PASS] dot buffer style 32.0
+[PASS] dot usm style 32.0
+[PASS] dot: two models collapse 
+[PASS] gemv buffer style 
+[PASS] gemv usm style 
+[PASS] gemv: two models collapse 
+[PASS] gemm buffer style 
+[PASS] gemm usm style 
+[PASS] gemm: two models collapse 
+[PASS] gemm usm trans path 
+[PASS] queue recorded every call 9
+[PASS] queue records both styles ['buffer', 'usm', 'buffer', 'usm', 'buffer', 'usm', 'buffer', 'usm', 'usm']
+[PASS] queue record carries result address + dispatch 
+[PASS] queue name is a record field, not a device 
+[PASS] dispatch resolves within the 356 {'unit': 305, 'kind': 'field_aux', 'of_total': 356}
+[PASS] event dispatch matches space dispatch 
+[PASS] mixed dtype raises (no promotion) 
+[PASS] bad handle type raises 
+[PASS] persistence gate: fresh process resolves same address unchanged 6a021ba7f5bef91198e97711448fd8d8bcf12026bc79173aad835ee8ace9effa
+
+RESULT: ALL PASS

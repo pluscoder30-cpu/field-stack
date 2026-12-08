@@ -1,0 +1,46 @@
+[PASS] vector shape/dtype 
+[PASS] matrix shape 
+[PASS] operand address is 256-bit hex 477d6106b625d668…
+[PASS] dispatch resolves within the 356 {'unit': 286, 'kind': 'field_aux', 'of_total': 356}
+[PASS] each operand lands its own address 
+[PASS] ragged matrix raises 
+[PASS] axpy 
+[PASS] dot 32.0
+[PASS] nrm2 
+[PASS] scal 
+[PASS] copy values, new address 
+[PASS] swap 
+[PASS] asum 
+[PASS] iamax 
+[PASS] axpy length mismatch raises 
+[PASS] gemv N 
+[PASS] gemv T alpha/beta 
+[PASS] ger 
+[PASS] symv U (unread triangle ignored) 
+[PASS] symv L (unread triangle ignored) 
+[PASS] trmv U N 
+[PASS] trmv U T 
+[PASS] trmv U unit diag 
+[PASS] gemv bad trans raises 
+[PASS] gemm NN 
+[PASS] gemm alpha/beta 
+[PASS] gemm TN 
+[PASS] gemm NT 
+[PASS] gemm TT 
+[PASS] gemm inner-dim mismatch raises 
+[PASS] syrk U N 
+[PASS] syrk L T 
+[PASS] syrk beta 
+[PASS] trsm L U N 
+[PASS] trsm alpha 
+[PASS] trsm R U N 
+[PASS] trsm L L T 
+[PASS] trsm unit diag 
+[PASS] float32 dot 7.0
+[PASS] float32 gemm values + dtype carried float32
+[PASS] mixed dtype raises (no promotion) 
+[PASS] persistence gate: fresh process resolves same address unchanged [[1.0, 2.0], [3.0, 4.0]]
+float64 (2, 2)
+6e5434c19c6370c32869745e86593dab67173336a9f02f203d9bd096b45f33a5
+
+RESULT: ALL PASS

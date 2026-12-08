@@ -1,0 +1,33 @@
+[PASS] agent count is constitution 356 356
+[PASS] kind counts 4/96/256 {'gpu': 4, 'core': 96, 'aux': 256, 'total': 356}
+[PASS] agent 0 is gpu 
+[PASS] agent 4 and 99 are core 
+[PASS] agent 100 and 355 are aux 
+[PASS] callback form visits all 356 
+[PASS] agent_get_info answers from declared record 
+[PASS] agent_get_info carries no ISA (no per-arch) 
+[PASS] agent out of range raises 
+[PASS] pool records name all kinds ['global_fine_grained', 'global_coarse_grained', 'global_extended_scope_fine_grained', 'group', 'private', 'readonly', 'kernarg']
+[PASS] allocations return 256-bit hex addresses 
+[PASS] pool collapse: identical round-trip bytes from both pools 
+[PASS] pool names recorded, residency one space 
+[PASS] string-named pool also lands in the one space 
+[PASS] free then resolve raises 
+[PASS] numeric round-trip across pools 
+[PASS] saxpy result hand-computed [12.0, 24.0, 36.0]
+[PASS] AQL record mirrors packet fields {'kernel_object': 'saxpy', 'grid_size_x': 3}
+[PASS] queue ordering record persisted 
+[PASS] dispatch completion sets signal to 0 
+[PASS] signal initial value recorded 
+[PASS] signal store/load 
+[PASS] signal exchange returns old value 
+[PASS] signal wait EQ holds 
+[PASS] signal wait LT fails as TimeoutError 
+[PASS] signal history records every set [5, 3, 0]
+[PASS] dispatch_unit sane {'unit': 229, 'kind': 'field_aux', 'of_total': 356}
+[PASS] each allocation lands own address 
+[PASS] persistence gate: fresh process resolves same records unchanged b'field-bytes'
+0
+['saxpy']
+
+RESULT: ALL PASS

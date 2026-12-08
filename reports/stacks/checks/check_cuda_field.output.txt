@@ -1,0 +1,44 @@
+[PASS] malloc returns 256-bit hex address 5747e577606b23bc…
+[PASS] memcpy HostToDevice returns same pointer 
+[PASS] memcpy DeviceToHost round-trip 
+[PASS] memcpy DeviceToDevice round-trip 
+[PASS] memcpy kind collapse: HostToHost same result 
+[PASS] memcpy kind collapse: Default same result 
+[PASS] memset 
+[PASS] mallocManaged is same space (no migration) 
+[PASS] memPrefetch is a no-op success in one space 
+[PASS] mallocHost is same space (no host tier) 
+[PASS] memcpyToSymbol/FromSymbol round-trip 
+[PASS] free then resolve raises 
+[PASS] device count is constitution 356 356
+[PASS] cuDeviceGetCount agrees 
+[PASS] unit 0 is field_gpu 
+[PASS] unit 4 is field_core 
+[PASS] unit 99 is field_core 
+[PASS] unit 100 is field_aux 
+[PASS] unit 355 is field_aux 
+[PASS] properties carry 4+96+256 
+[PASS] properties carry no compute capability (never probed) 
+[PASS] device out of range raises 
+[PASS] set/get device record 
+[PASS] cuCtxCreate is a record of the current unit 
+[PASS] numeric memcpy round-trip 
+[PASS] saxpy result hand-computed [12.0, 24.0, 36.0]
+[PASS] cuLaunchKernel maps to same dispatch 
+[PASS] launch dispatch within 356 [{'unit': 284, 'kind': 'field_aux', 'of_total': 356}, {'unit': 8, 'kind': 'field_core', 'of_total': 356}]
+[PASS] cublasGemmEx status success 
+[PASS] cublasGemmEx hand-computed (col-major) [20.0, 43.0, 22.0, 51.0]
+[PASS] cublasGemmEx mixed compute type raises (no promotion) 
+[PASS] cublasAxpy hand-computed [12.0, 24.0, 36.0]
+[PASS] cublasDdot hand-computed [1,2,3].[4,5,6]=32 32.0
+[PASS] cublasDgemv hand-computed [3.0, 7.0]
+[PASS] handle records calls in order ['cublasGemmEx', 'cublasAxpy', 'cublasDdot', 'cublasDdot', 'cublasDgemv']
+[PASS] stream records both ops in order [{'seq': 1, 'op': 'cudaMemcpy', 'stream': 'stream-1'}, {'seq': 2, 'op': 'cudaLaunchKernel', 'stream': 'stream-1'}]
+[PASS] stream records sequenced 
+[PASS] event records stream position 
+[PASS] dispatch_unit sane {'unit': 234, 'kind': 'field_aux', 'of_total': 356}
+[PASS] each malloc lands own address 
+[PASS] persistence gate: fresh process resolves same addresses unchanged b'hello'
+[14.0, 28.0, 42.0]
+
+RESULT: ALL PASS

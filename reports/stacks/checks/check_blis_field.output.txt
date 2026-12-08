@@ -1,0 +1,36 @@
+[PASS] blis_field rides openblas_field (same operand type) 
+[PASS] delta module imports the wave-1 package 
+[PASS] not initialized before bli_init 
+[PASS] bli_init returns a 256-bit field address 32af2a650f4cafdd…
+[PASS] initialized after bli_init 
+[PASS] init record resolves from the registry [{'event': 'bli_init', 'seq': 1, 'surface': 'blis_field', 'address': '32af2a650f4cafdd8ffd9c3f382be23585771c22b0009e2b36163ddee2ea0fa8', 'landing_index': 0}]
+[PASS] not initialized after bli_finalize 
+[PASS] finalize record lands after init, in landing order ['bli_init', 'bli_finalize']
+[PASS] vector shape/dtype 
+[PASS] operand address is 256-bit hex 91314815d49af20e…
+[PASS] dispatch resolves within the 356 {'unit': 309, 'kind': 'field_aux', 'of_total': 356}
+[PASS] BliObj is the operand record (obj_t field form) 
+[PASS] bli_axpyv 
+[PASS] bli_daxpyv 
+[PASS] bli_dotv 32.0
+[PASS] bli_ddotv 
+[PASS] bli_scalv 
+[PASS] bli_copyv values, new address 
+[PASS] bli_amaxv 
+[PASS] bli_saxpyv on float64 operands raises (no promotion) 
+[PASS] bli_saxpyv on float32 operands works 
+[PASS] bli_dgemv N 
+[PASS] bli_gemv BLIS_TRANSPOSE alpha/beta 
+[PASS] BLIS_TRANSPOSE constant is the T flag 
+[PASS] bli_gemv bad trans raises 
+[PASS] bli_dgemm NN 
+[PASS] bli_gemm NN 
+[PASS] bli_dgemm TN 
+[PASS] bli_sgemm values + dtype carried float32
+[PASS] bli_dgemm on float32 operands raises (no promotion) 
+[PASS] flag constants for uplo/diag 
+[PASS] persistence gate: fresh process resolves operand + lifecycle records unchanged [[1.0, 2.0], [3.0, 4.0]]
+['bli_init', 'bli_finalize', 'bli_init']
+6e5434c19c6370c32869745e86593dab67173336a9f02f203d9bd096b45f33a5
+
+RESULT: ALL PASS
