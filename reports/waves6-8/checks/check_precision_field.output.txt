@@ -1,0 +1,34 @@
+[PASS] mpz 2^64-1 is one limb [B-1] 
+[PASS] mpz add carries into a new limb 
+[PASS] mpz sub borrows back 
+[PASS] mpz mul (B-1)^2 limbs [1, B-2] 
+[PASS] mpz mul sign 
+[PASS] mpz add/mul cross-check vs Python bigint 
+[PASS] mpz divmod hand case q=B-1 r=12345 
+[PASS] mpz tdiv truncates toward zero (-7/2: q=-3 r=-1) 
+[PASS] mpz div by zero raises (no value landed) 
+[PASS] mpz cmp 
+[PASS] mpz zero: named form, no limbs, no count field 
+[PASS] mpz zero is add-identity 
+[PASS] mpfr operands exact at prec 4 
+[PASS] mpfr RNDN tie-to-even: 19/16 -> 5/4, ternary +1 
+[PASS] mpfr RNDN sticky (guard+sticky) rounds up: 77/64 -> 5/4 
+[PASS] mpfr RNDN guard 0 rounds down: 75/64 -> 9/8, ternary -1 
+[PASS] mpfr RNDZ/RNDD on +tie -> 9/8; RNDU -> 5/4 
+[PASS] mpfr RNDD negative tie -> -5/4, ternary -1 
+[PASS] mpfr rounding carries out: 31/16 -> 2, ternary +1 
+[PASS] mpfr mul exact: 3/2 * 5/4 = 15/8, ternary 0 
+[PASS] mpfr signed zeros: form zero, exp None, no limbs, sign phase differs 
+[PASS] mpfr -0 + -0 = -0; -0 + +0 = +0 (RNDN) 
+[PASS] mpfr +inf + -inf = nan (named form) 
+[PASS] mpc mul hand case (3+2i)(1-4i) = 11-10i exact 
+[PASS] mpc add: re tie-to-even 5/4 (ternary +1), im cancels to +0 form 
+[PASS] mpc mul cross-check vs exact Fraction arithmetic 
+[PASS] address is 256-bit hex 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] dispatch inside the 356 
+[PASS] sign is a waveform phase (neg = antiphase bit 1) 
+[PASS] coherence intact == 1.0 and above threshold 
+[PASS] cross-process persistence gate 
+
+32/32 PASS

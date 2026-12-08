@@ -1,0 +1,29 @@
+PASS CSC record round-trips exactly (p/i/x as landed)
+PASS nnz counts only carried entries (5 of 9)
+PASS density = 5/9
+PASS dense expansion matches the hand matrix
+PASS explicit zero value refused at landing
+PASS malformed col_ptr refused
+PASS triplet duplicates summed: A = [[3,5],[4,0]] in CSC
+PASS cancelling triplets drop out (no zero carried)
+PASS matvec M@[1,2,3] = [5,6,19] (hand)
+PASS matvec by the zero vector gives the zero vector (computed, not stored in A)
+PASS lower trisolve = [1, 2, 14/5] (hand)
+PASS upper trisolve = [1, 2] (hand)
+PASS LU perm = [1,2,0] (hand pivoting)
+PASS L = [[1,0,0],[0,1,0],[1/2,-1/2,1]] (hand)
+PASS U = [[4,3,1],[0,1,2],[0,0,1/2]] (hand)
+PASS factor nnz: L carries 5, U carries 6 (fill only where created)
+PASS L@U == P@A (multiplied independently in the check)
+PASS LU solve recovers x = [1,2,3] (hand: A@[1,2,3] = [4,13,8])
+PASS singular matrix refused at LU (zero pivot)
+PASS address is 256-bit hex
+PASS live agreement verify_address
+PASS dispatch inside the 356 units
+PASS coherence of intact matrix = 1.0, above the 0.5618 threshold
+PASS carrier shape recorded (one phase per block, no zero phase)
+PASS phase_at(0) raises (steps start at 1)
+PASS identical matrix lands at a NEW dynamic address, both resolve
+PASS persistence gate: child process resolves M and reproduces matvec [5,6,19]
+
+27/27 PASS

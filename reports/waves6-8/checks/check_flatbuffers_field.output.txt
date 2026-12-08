@@ -1,0 +1,37 @@
+[PASS] sample buffer == hand-computed 56-byte literal 
+[PASS] sample buffer length == 56 
+[PASS] root uoffset == 16 (hand) 
+[PASS] vtable header/entries == (10, 16, [4, 8, 12]) (hand) 
+[PASS] soffset == 12 and vtable resolves to offset 4 (hand) 
+[PASS] alignment padding: bytes 14-15 are zero, table starts 4-aligned at 16 
+[PASS] string region: len 3, 'Phi', NUL terminator at 39 
+[PASS] vector region: len 3 at 40, elements 10/20/30 inline after it 
+[PASS] docs worked example == hand-transcribed 56-byte literal 
+[PASS] docs buffer length == 56 
+[PASS] docs vtable == size 16, object 22, entries [4, 0, 20, 16, 0, 0] (document's numbers) 
+[PASS] docs read-back: pos (1.0, 2.0, 3.0), hp 50, name 'fred' 
+[PASS] docs absent fields: mana -> default 150, inventory -> None, color -> default 2 
+[PASS] read_sample == {hp: 300, name: 'Phi', scores: [10, 20, 30]} 
+[PASS] string_view is a memoryview whose .obj is the caller's bytearray 
+[PASS] vector view is a memoryview onto the same buffer, 12 bytes for 3 int32 
+[PASS] zero-copy scalar: mutating the bytes changes the next read (300 -> 777) 
+[PASS] zero-copy string: the view itself now reads 'Xhi' 
+[PASS] zero-copy vector: element read in place now returns 99 
+[PASS] vector_int32_at out of range raises IndexError 
+[PASS] waveform round-trip: presence bits [1,1,1] decode back 
+[PASS] waveform: no zero phase, identical bits still advance 
+[PASS] phase_at(0) raises: zero does not exist 
+[PASS] buffer address is 256-bit hex 
+[PASS] field read_sample_at resolves and reads {300, 'Phi', [10, 20, 30]} 
+[PASS] presence bits resolve from the waveform payload as [1, 1, 1] 
+[PASS] schema payload resolves to the hand schema text 
+[PASS] dynamic: the identical buffer lands at a NEW address 
+[PASS] dynamic: both addresses resolve to the identical wire bytes 
+[PASS] live agreement: verify_address on buffer and schema payloads 
+[PASS] dispatch inside the 356 
+[PASS] coherence: threshold 0.5618; intact buffer payload measures 1.0 and is coherent 
+[PASS] cross-process: child resolves the buffer and reads the sample back 
+[PASS] cross-process: live agreement holds in the child 
+[PASS] cross-process: presence waveform bits resolve in the child as [1, 1, 1] 
+
+35/35 checks passed

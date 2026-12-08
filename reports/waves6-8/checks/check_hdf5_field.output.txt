@@ -1,0 +1,51 @@
+PASS  dataspace 6x8 rank 2
+PASS  dataspace 6x8 holds 48 elements
+PASS  scalar dataspace holds exactly 1 element
+PASS  rank 33 refused (H5S_MAX_RANK = 32)
+PASS  zero extent refused
+PASS  maxdims below dims refused
+PASS  unlimited maxdim recorded as None
+PASS  class ids match H5Tpublic.h
+PASS  H5T_STD_I32LE: integer, 4 bytes, signed
+PASS  H5T_STD_U8LE: 1 byte, unsigned
+PASS  H5T_IEEE_F64LE: 8 bytes
+PASS  H5T_IEEE_F32LE: 4 bytes
+PASS  string type size is its declared length
+PASS  compound packed offsets 0/4/12, size 16
+PASS  enum over U8: size 1, values 0/1/2 in declaration order
+PASS  SET hyperslab selects 24 elements (2x3 blocks of 2x2)
+PASS  SET hyperslab rows {0,1,3,4}, cols {0,1,3,4,6,7}
+PASS  NOTB removes the 6 block corners, 18 remain
+PASS  SET-then-NOTB reproduces the documented written matrix exactly
+PASS  h5_select hyperslab: 48 elements (2x4 blocks of 3x2)
+PASS  h5_select hyperslab spans (0,1)..(6,11)
+PASS  hyperslab past the extent refused
+PASS  doc Example 1: 12x12 by 4x4 -> 3x3 grid, 9 chunks
+PASS  doc Example 1: every chunk holds 16 elements, 144 total
+PASS  6x8 by 4x4 -> 2x2 grid; edge chunks clipped to 16/16/8/8
+PASS  write selection touches all 4 chunks
+PASS  a 2x2 corner selection touches only chunk (0,0)
+PASS  read hyperslab selects 24 elements
+PASS  read hyperslab also touches all 4 chunks
+PASS  tree paths are /, /g, /g/DS1
+PASS  dataset node carries its datatype and dataspace records
+PASS  dataset node carries the chunked layout with the 2x2 grid
+PASS  read_all returns the documented matrix, flat
+PASS  read_hyperslab returns the hand-derived 24 values
+PASS  attribute resolves with its datatype and values
+PASS  duplicate path refused
+PASS  dataset with wrong data length refused
+PASS  state address is a 256-bit hash (64 hex chars)
+PASS  live agreement: verify_address(state)
+PASS  identical root record lands at a NEW address (dynamic addressing)
+PASS  both roots resolve
+PASS  dispatch lands inside the 356 units
+PASS  coherence of an intact state is 1.0, above the 0.5618 threshold
+PASS  build log waveform round-trips to [group, group, dataset] bits
+PASS  no waveform phase is zero
+PASS  phase_at(0) raises: zero does not exist
+PASS  persistence gate: child process adopts the file from its state address
+PASS  persistence gate: child reproduces the hyperslab read
+PASS  persistence gate: child reproduces the root attribute and live agreement
+
+49/49 checks passed

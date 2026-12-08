@@ -1,0 +1,58 @@
+PASS orient CCW +1
+PASS orient CW -1
+PASS orient collinear 0
+PASS orient fractional sign
+PASS orient fractional determinant == 5/36
+PASS float det of near-degenerate case is exactly 0.0 (hand-derived)
+PASS float predicate says COLLINEAR (wrong)
+PASS exact predicate says -1 (the geometry's sign)
+PASS exact determinant is exactly -1
+PASS filtered predicate returns the exact sign -1
+PASS filter fell back to exact exactly once
+PASS filtered predicate decides the easy case in float
+PASS incircle sign d=(5, 1)
+PASS incircle determinant d=(5, 1) == 3400
+PASS incircle agrees with circumcenter route d=(5, 1)
+PASS incircle sign d=(5, 5)
+PASS incircle determinant d=(5, 5) == 5000
+PASS incircle agrees with circumcenter route d=(5, 5)
+PASS incircle sign d=(10, 10)
+PASS incircle determinant d=(10, 10) == 0
+PASS incircle agrees with circumcenter route d=(10, 10)
+PASS incircle sign d=(11, 10)
+PASS incircle determinant d=(11, 10) == -1100
+PASS incircle agrees with circumcenter route d=(11, 10)
+PASS incircle refuses a non-CCW triple
+PASS hull indices == [0,1,2,3]
+PASS hull points CCW as hand-listed
+PASS hull area exactly 12
+PASS delaunay triangle sets == hand sets
+PASS delaunay triangles all CCW
+PASS delaunay empty-circle property via circumcenter route
+PASS center point incident to all 4 triangles
+PASS each corner incident to exactly 2 triangles
+PASS every triangle has exactly 2 neighbours
+PASS resolved points equal the landed rationals exactly
+PASS point payload is a rational phase-space record
+PASS field orientation (0,0),(4,0),(1,2) == +1 decided in float
+PASS field hull indices
+PASS field hull area string == 12/1
+PASS hull waveform bits == hand bits
+PASS waveform round-trip decodes the hull bits
+PASS waveform has no zero phase
+PASS identical bits still advance (waveform moves)
+PASS phase_at(0) raises (zero does not exist)
+PASS field delaunay triangles == hand sets
+PASS field delaunay incidence: center in 4
+PASS identical point payload lands at a NEW address
+PASS both addresses resolve to the same record
+PASS live agreement on points and state
+PASS dispatch inside the 356 units
+PASS coherence of intact state == 1.0
+PASS is_coherent vs the 0.5618 threshold
+PASS cross-process: child adopts the landed state
+PASS cross-process: hull of the square+center set == [0,1,2,3]
+PASS cross-process: delaunay reproduced from the state address
+PASS cross-process: live agreement + coherence hold
+
+56 passed, 0 failed

@@ -1,0 +1,46 @@
+[PASS] message numbers match src/ssh.h 
+[PASS] frame of 4-byte payload is 16 bytes, packet_length 12 (16, 12, 7)
+[PASS] frame round-trip returns the payload 
+[PASS] frame of 1-byte payload pads to 10, packet_length 12 
+[PASS] empty payload refused (no zero-length payload) 
+[PASS] oversize payload refused at the trans ceiling 
+[PASS] parse rejects a lying packet_length 
+[PASS] stdlib HMAC-SHA256 matches RFC 4231 test case 1 b0344c61d8db3853
+[PASS] packet_mac is HMAC-SHA256 over (step || frame) 
+[PASS] verify_packet_mac accepts its own mac and rejects a flipped one 
+[PASS] sequence step zero refused (zero does not exist) 
+[PASS] mac differs by sequence step (dynamic, not static) 
+[PASS] host-key record carries type, blob and SHA256 fingerprint SHA256:mKqU+0K8OhKmA8bBQi9Rz0Q5l7/g160hIP+rJYSTNj4
+[PASS] host-key address is a 256-bit dynamic address 
+[PASS] accept_peer: live agreement holds for the landed host key 
+[PASS] verify_address re-derives the host-key address 
+[PASS] host-key payload is coherent vs 0.5618 
+[PASS] accept_peer refuses a payload that is not a host-key record 
+[PASS] accept_peer refuses an unknown address 
+[PASS] dynamic addressing: same key landed again gets a new address 
+[PASS] session starts at banner, sequence step 1 
+[PASS] illegal transition banner -> auth refused 
+[PASS] full stock order reaches open ['banner', 'kexinit', 'kex', 'newkeys', 'service', 'auth', 'open']
+[PASS] sequence step advances and never sits at zero 8
+[PASS] rekey: open -> kexinit is the one backward edge 
+[PASS] attempts count from 1, outcomes recorded 
+[PASS] authenticated_user reads back the successful record 
+[PASS] MAX_AUTH_TRIES = 10 caps the log 
+[PASS] first channel index is 1 (no zero channel) 
+[PASS] send 100: transwindow 24576 -> 24476, bytes_out 100 
+[PASS] window adjust +1000: transwindow 25476 
+[PASS] receive 76: recvwindow 24576 -> 24500, bytes_in 76 
+[PASS] data beyond the window refused 
+[PASS] second channel index is 2, remotechan carried 
+[PASS] eof lands as state on the record 
+[PASS] close lands a closed record (nothing deleted) 
+[PASS] a closed channel refuses further updates 
+[PASS] waveform round-trip decodes the same bits 
+[PASS] waveform never rests: consecutive equal bits still advance phase 
+[PASS] dispatch_unit sane within the 356 constitution {'unit': 39, 'kind': 'field_core', 'of_total': 356, 'phase': 3.6923606201778014}
+[PASS] persistence gate: fresh process resolves the same records unchanged kexinit
+direct-tcpip closed
+True
+True
+
+RESULT: ALL PASS

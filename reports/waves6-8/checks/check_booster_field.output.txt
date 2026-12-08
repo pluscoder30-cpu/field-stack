@@ -1,0 +1,31 @@
+[PASS] newc header is byte-exact (110 bytes) 
+[PASS] newc name/data placement 
+[PASS] newc trailer + 512 padding len=512
+[PASS] newc decode round-trip [{'name': 'init', 'mode': 33261, 'data': b'X'}]
+[PASS] newc bad magic raises 
+[PASS] manifest paths sorted ['/bin/sh', '/etc', '/etc/mdadm.conf', '/init']
+[PASS] entry records carry kind+mode 
+[PASS] file payload resolves byte-identical 
+[PASS] entry address is 256-bit hex f42bdd92512ca814…
+[PASS] dispatch resolves within the 356 {'unit': 334, 'kind': 'field_aux', 'of_total': 356, 'phase': 1.6815736788371396}
+[PASS] manifest length counts file-set entries 
+[PASS] module closure deps-first ['d', 'b', 'c', 'a']
+[PASS] module closure of leaf is itself 
+[PASS] force-load list 
+[PASS] module record resolved 
+[PASS] module cycle raises 
+[PASS] config round-trips by address 
+[PASS] to_cpio emits the file set + config ['bin/sh', 'etc', 'etc/booster.init.json', 'etc/mdadm.conf', 'init']
+[PASS] to_cpio file bytes + symlink target as data 
+[PASS] from_cpio re-lands the same file set 
+[PASS] from_cpio refuses device nodes by name 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] phase_at(0) raises — zero does not exist 
+[PASS] waveform round-trip over landed phases phases never rest: 5 distinct phases for 5 bits
+[PASS] coherence of intact payload is 1.0 and passes 0.5618 
+[PASS] persistence gate: fresh process resolves same manifest unchanged ['/bin/sh', '/etc', '/etc/mdadm.conf', '/init']
+b'ARRAY /dev/md0\n'
+['d', 'b', 'c', 'a']
+e7cfb42aaf32519f7df62ef8034bc7dfbdd1f8b5eb774a5fd159b76436c398ba
+
+RESULT: ALL PASS

@@ -1,0 +1,46 @@
+[PASS] blake2b-512 RFC7693 'abc' 
+[PASS] blake2b-512 RFC7693 empty 
+[PASS] blake2b multi-block vs hashlib 
+[PASS] blake2b keyed vs hashlib 
+[PASS] blake2b keyed empty vs hashlib 
+[PASS] generichash default is blake2b-32 
+[PASS] blake2b rejects outlen 65 
+[PASS] poly1305 RFC8439 vector 
+[PASS] poly1305 empty message tag == s 
+[PASS] poly1305_verify accepts its tag 
+[PASS] poly1305_verify rejects a flipped tag byte 
+[PASS] poly1305 rejects short key 
+[PASS] quarter-round RFC8439 §2.1.1 
+[PASS] chacha20 block RFC8439 A.1 zero vector 
+[PASS] chacha20 counter changes the block 
+[PASS] constant_time_eq equal 
+[PASS] constant_time_eq first byte differs 
+[PASS] constant_time_eq last byte differs 
+[PASS] constant_time_eq length differs 
+[PASS] key address is 256-bit hex 
+[PASS] key trusted by live agreement 
+[PASS] phase record carries landing step >= 1 
+[PASS] phase record phase in (0, 2pi] 
+[PASS] phase record phase == phase_at(step) 
+[PASS] dispatch within the 356 {'unit': 346, 'kind': 'field_aux', 'of_total': 356, 'phase': 5.348391206862658}
+[PASS] record payload resolves and guard is intact 
+[PASS] guard rejects wrong key material 
+[PASS] canary size is libsodium's 16 
+[PASS] record holds the key digest, held_as phase_record 
+[PASS] record does NOT hold the raw key bytes 
+[PASS] poly1305 under a held key verifies 
+[PASS] dynamic: identical key material lands at a new address 
+[PASS] dynamic: both key records verify live 
+[PASS] dynamic: later landing has a later step 
+[PASS] waveform round-trip 
+[PASS] waveform never at zero phase 
+[PASS] identical bits still advance (dynamic waveform) 
+[PASS] phase_at rejects step 0 (zero does not exist) 
+[PASS] threshold is his number 
+[PASS] intact key record coherence == 1.0 
+[PASS] intact key record is_coherent 
+[PASS] tampered coherence in (0,1) and below threshold (measured 0.500)
+[PASS] tampered payload is not coherent 
+[PASS] persistence gate cross-process (key + live agreement + guard) 
+
+FAILURES: none

@@ -1,0 +1,38 @@
+[PASS] trivial loss s=5 -> (5,1,0) 
+[PASS] huber a=1 inlier s=0.25 -> (0.25,1,0) 
+[PASS] huber a=1 s=4 -> (3, 1/2, -1/16) (hand) 
+[PASS] huber a=2 s=9 -> (8, 2/3, -1/27) (hand) 
+[PASS] cauchy a=1 s=3 -> (log4, 1/4, -1/16) (hand) 
+[PASS] cauchy a=2 s=4 -> (4log2, 1/2, -1/16) (hand) 
+[PASS] loss scale a=0 raises (zero does not exist) 
+[PASS] cost_of trivial on residuals [3,4] == 0.5*(9+16) == 12.5 
+[PASS] cost_of huber a=1 on residual [2] == 0.5*rho(4) == 1.5 
+[PASS] exp_mc residual at the true params == 0 
+[PASS] exp_mc jacobian at x=2 == [-2e^0.7, -e^0.7] 
+[PASS] line_ab residual (a=2,b=3,x=4,y=10) == -1, jac [-4,-1] 
+[PASS] exp_ab jacobian == [-e^1, -4e^1] (hand: -a*x*e^(bx) = -2*2*e) 
+[PASS] unknown model raises 
+[PASS] solve_dense matches exact rational solve [0.22222222222222224, 0.11111111111111104, 1.4444444444444446] vs [0.2222222222222222, 0.1111111111111111, 1.4444444444444444]
+[PASS] schur_solve (eliminate idx 0) matches exact rational solve [0.22222222222222224, 0.11111111111111104, 1.4444444444444446]
+[PASS] schur_solve (eliminate idx 1,2) matches exact rational solve [0.22222222222222224, 0.11111111111111109, 1.4444444444444444]
+[PASS] exp_mc fit recovers m=0.3 to 1e-9 (upstream documented value) m=0.29999999999999993
+[PASS] exp_mc fit recovers c=0.1 to 1e-9 (upstream documented value) c=0.10000000000000026
+[PASS] exp_mc fit converged with ~zero cost cost=8.382e-31 iters=21
+[PASS] every residual block landed as its own record (11 blocks) 
+[PASS] problem record resolves and names all 11 block addresses 
+[PASS] iteration records landed, steps start at 1 
+[PASS] accept history waveform round-trips to the accept bits 
+[PASS] solution payload is coherent vs the 0.5618 threshold 
+[PASS] live agreement on the solution address 
+[PASS] dispatch inside the 356 units 
+[PASS] exact line fit recovers (2, 3) to 1e-9 [2.0, 3.0]
+[PASS] LM with Schur elimination of b still recovers (2, 3) to 1e-9 [2.0, 3.0]
+[PASS] plain LSQ on outlier data == hand closed form (6.309090..., -8.490909...) [6.309090909090568, -8.49090909090727]
+[PASS] huber fit differs from plain LSQ by > 3 in slope (hand result differs) huber=[2.083333333365286, 2.7777777776906767]
+[PASS] huber fit is near the true (2, 3): |a-2|<0.15, |b-3|<0.3 huber=[2.083333333365286, 2.7777777776906767]
+[PASS] cauchy fit is nearer still: |a-2|<0.01, |b-3|<0.01 cauchy=[2.00105479269839, 2.997187226624886]
+[PASS] phase_at(0) raises (zero does not exist) 
+[PASS] phase_at(1) is in (0, 2pi] 
+[PASS] cross-process gate: child resolves solution, params match, live agreement holds 
+
+ALL PASS

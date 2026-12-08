@@ -1,0 +1,32 @@
+[PASS] quantize_multiplier(0.375) == (1610612736, -1) 
+[PASS] quantize_multiplier(0.5) == (1073741824, 0) 
+[PASS] quantize_multiplier(1.5) == (1610612736, +1) 
+[PASS] quantize_multiplier(0.0) == (0, 0) (stock flush, as a value) 
+[PASS] smaller-than-one-exp(0.375) left_shift == -1 
+[PASS] smaller-than-one-exp rejects 1.5 
+[PASS] doubling_high_mul_no_sat(100, M) == 75 
+[PASS] doubling_high_mul(100, M) == 75 (saturating twin agrees) 
+[PASS] doubling_high_mul(-100, M) == -75, both forms 
+[PASS] doubling_high_mul(INT32_MIN, INT32_MIN) == INT32_MAX 
+[PASS] rounding_divide_by_power_of_two(75, 1) == 38 
+[PASS] rounding_divide_by_power_of_two(-75, 1) == -38 
+[PASS] rounding_divide_by_power_of_two(x, 0) == x 
+[PASS] requantize(100, M, -1) == 38 
+[PASS] requantize(-100, M, -1) == -38 
+[PASS] TFLM and CMSIS signatures agree on 100 and on -13 
+[PASS] tensor round-trips by address (values, shape, quant record) 
+[PASS] 0 inside a tensor is data and round-trips 
+[PASS] tensor header carries no arena offset 
+[PASS] fully_connected_s8 outputs == [5, 24] 
+[PASS] fully_connected clamps to activation max 127 
+[PASS] model record runs over addresses to [3, 12] 
+[PASS] model ops name addresses, and every one verifies live 
+[PASS] address is 256-bit hex 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] dispatch inside the 356 
+[PASS] waveform round-trip 
+[PASS] waveform never rests at zero phase 
+[PASS] coherence intact == 1.0 and above threshold 
+[PASS] cross-process persistence gate 
+
+30/30 PASS

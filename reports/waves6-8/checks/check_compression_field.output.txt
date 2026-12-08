@@ -1,0 +1,49 @@
+[PASS] LZ4 example A compresses to the hand-worked 19 bytes 
+[PASS] LZ4 example A round-trips 
+[PASS] LZ4 example A sequences (10 lit, off 10, ml 15; 5 lit) 
+[PASS] LZ4 spec Example 1: 48 literals -> token F0, ext byte 33 
+[PASS] LZ4 48-literal block round-trips 
+[PASS] LZ4 spec Example 2: length 280 -> ext [255, 10] 
+[PASS] LZ4 spec Example 3: length 15 -> ext [0] (the zero must be output) 
+[PASS] LZ4 example C (overlap, offset 1) hand-worked bytes 
+[PASS] LZ4 example C round-trips (match length 23 > offset 1) 
+[PASS] LZ4 empty input is the single zero token byte 
+[PASS] LZ4 sub-13-byte block is one literal sequence (token B0) 
+[PASS] LZ4 offset 0 rejected as invalid 
+[PASS] LZ4 offset beyond produced output rejected 
+[PASS] LZ4 truncated literal run rejected 
+[PASS] LZ4_COMPRESSBOUND(30) == 30 + 0 + 16 == 46 (lz4.h macro) 
+[PASS] LZ4_COMPRESSBOUND(255) == 255 + 1 + 16 == 272 
+[PASS] endOnOutputSize: too-small output buffer -> failure (None) 
+[PASS] endOnOutputSize: exact-size buffer succeeds 
+[PASS] endOnInputSize: bound-sized buffer succeeds 
+[PASS] endOnInputSize: below-bound buffer is a contract violation 
+[PASS] partial decode (endOnOutputSize) stops at target in literals 
+[PASS] partial decode stops mid-match at exactly the target 
+[PASS] partial decode target beyond content returns the whole content 
+[PASS] partial decode target 0 returns empty 
+[PASS] LZ4 500-byte repetitive payload round-trips and shrinks 
+[PASS] LZ4 incompressible 256 bytes expand within the bound (258 <= 273) 
+[PASS] zstd frame 1 (single-segment, FCS 200) byte-exact 
+[PASS] zstd frame 1 parses: single-segment, window == FCS == 200 
+[PASS] zstd frame 2 byte-exact (FHD 0x46, WD 0x68, DID 34 12, FCS E8 02) 
+[PASS] zstd frame 2 parses: FCS 744+256=1000, window 8388608, DID 4660 
+[PASS] zstd minimal frame (FHD 0, WD 0) byte-exact, window = 1 KB minimum 
+[PASS] window descriptor formula: 0x07 -> 1024 + 128*7 = 1920 
+[PASS] window descriptor for 8 MiB is 0x68 (exponent 13, mantissa 0) 
+[PASS] zstd reserved bit set is rejected 
+[PASS] zstd bad magic is rejected 
+[PASS] skippable frame magic 0x184D2A50 recognised, Frame_Size 3 
+[PASS] zstd FCS 2-byte form boundary: 65791 stored as 65535, parses back 
+[PASS] single-segment without a content size is refused 
+[PASS] field LZ4: landed block resolves to the hand-worked bytes 
+[PASS] field LZ4: record carries the hand-worked sequence table 
+[PASS] field LZ4: decompress lands a payload equal to the original 
+[PASS] field zstd: landed header resolves to the hand-worked bytes 
+[PASS] verify_address: live agreement holds for landed payloads 
+[PASS] dispatch resolves inside the 356-unit constitution 
+[PASS] coherence of an intact landed block is 1.0, above the 0.5618 line 
+[PASS] token byte 0xAB rides the dynamic binary waveform and decodes back 
+[PASS] persistence gate: another process resolves the landed block 
+
+47/47 PASS

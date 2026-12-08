@@ -1,0 +1,42 @@
+[PASS] l2_sqr((1,2),(4,6)) == 25 (hand: 9+16) 
+[PASS] ip_distance((1,2),(3,4)) == -10 (hand: 1-11) 
+[PASS] ip_distance of orthogonal vectors == 1 
+[PASS] cosine((3,4),(4,3)) == 0.04 (hand: 1-24/25) 
+[PASS] cosine((1,0),(1,1)) == 1-1/sqrt(2) 
+[PASS] cosine of a zero vector raises (zero does not exist) 
+[PASS] level rule: u=0.5 -> 0, u=0.1 -> 1, u=0.01 -> 3 (hand, M=4) 
+[PASS] level rule refuses u=0 (zero does not exist) 
+[PASS] element address is 256-bit hex 
+[PASS] element round-trip by label 
+[PASS] index holds all 8 elements 
+[PASS] levels match the documented -ln(u)/ln(M) rule, replicated independently {10: 1, 11: 0, 12: 0, 13: 0, 20: 0, 21: 0, 22: 0, 23: 0}
+[PASS] entry point is the first element at the maximum level 
+[PASS] build-log waveform bits match the replicated level history [1, 0, 0, 0, 0, 0, 0, 0]
+[PASS] waveform round-trip: bits [0,0,1] decode back 
+[PASS] waveform: no zero phase, identical bits still advance 
+[PASS] phase_at(0) raises: zero does not exist 
+[PASS] dynamic: identical vector lands at a new address 
+[PASS] dynamic: both addresses resolve to the same vector 
+[PASS] live agreement: verify_address on element and state 
+[PASS] dispatch inside the 356 
+[PASS] layer-0 degrees within [1, maxM0=8] {10: 7, 11: 7, 12: 7, 13: 7, 20: 7, 21: 7, 22: 7, 23: 7}
+[PASS] layer-0 graph is connected (BFS from entry point reaches all 8) 
+[PASS] knn q1 labels == brute force [10, 11, 12] 
+[PASS] knn q1 distances == hand values [0.05, 0.65, 0.85] 
+[PASS] knn q1 distances == brute-force distances 
+[PASS] knn q2 labels/dists == hand [20, 22] / [0.05, 0.65] 
+[PASS] knn k=8 returns every element in brute-force order 
+[PASS] ip space: knn order [1, 3, 2], dists [0, 0.5, 1] (hand) 
+[PASS] cosine space: knn [5, 7], dists [0, 1-1/sqrt(2)] (hand) 
+[PASS] single-element index: knn returns it, dist 3^2+4^2=25 
+[PASS] duplicate label raises (stock replace path omitted by name) 
+[PASS] wrong-dim vector raises 
+[PASS] k larger than the index raises 
+[PASS] searching an empty index raises 
+[PASS] coherence threshold is 0.5618 
+[PASS] intact state payload measures coherence 1.0 and is coherent 
+[PASS] cross-process: adopted index reproduces knn q1 labels [10, 11, 12] 
+[PASS] cross-process: build waveform and levels resolve in the child 
+[PASS] cross-process: live agreement holds in the child 
+
+40/40 checks passed

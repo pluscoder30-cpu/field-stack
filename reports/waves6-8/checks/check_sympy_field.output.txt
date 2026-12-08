@@ -1,0 +1,52 @@
+[PASS] rational: 1/2 + 1/3 == 5/6 (hand) 
+[PASS] rational: (2/3)*(9/4) == 3/2 (hand) 
+[PASS] rational: (3/4)**2 == 9/16 (hand) 
+[PASS] rational: (2/3)**(-1) == 3/2 (hand) 
+[PASS] rational: sqrt(4) == 2 exactly (hand) 
+[PASS] rational: 8**(1/3) == 2 exactly (hand) 
+[PASS] rational: sqrt(2) stays symbolic (no float rounding) 
+[PASS] canonical: x + 1 == 1 + x, and x*y == y*x (commutativity by structure) 
+[PASS] canonical: like terms collect: x + x == 2*x; 2*x + 3*x == 5*x 
+[PASS] canonical: exponents collect: x*x == x**2; x**2 * x**3 == x**5 
+[PASS] canonical: Add args of x**2 + 2*x + 1 are (1, 2*x, x**2) (stock order) (1, 2*x, (x)**(2))
+[PASS] sort_key: sorted([x, x**2, sqrt(x), x**3]) == [sqrt(x), x, x**2, x**3] (documented) 
+[PASS] sort_key: sorted([sin(x)*cos(x), sin(x)]) == [sin(x)*cos(x), sin(x)] (documented) 
+[PASS] sort_key: sorted((x + 1/x).args) == [1/x, x] (documented) 
+[PASS] identity: two constructions are interned to one object (cacheit analogue) 
+[PASS] identity: after clear_cache the rebuilt object is a NEW object 
+[PASS] identity: ...but still the same expression (eq, hash, structural hash) 
+[PASS] identity: different structure, different hash 
+[PASS] diff: diff(cos(x), x) == -sin(x) (documented) 
+[PASS] diff: diff(exp(x**2), x) == 2*x*exp(x**2) (documented) 
+[PASS] diff: third derivative of x**4 == 24*x (documented) 
+[PASS] diff: d/dx[x**3*sin(x) + cos(2*x)] == hand-derived product/chain result 
+[PASS] diff: d/dx[log(x)] == 1/x; d/dx[tan(x)] == 1 + tan(x)**2 (hand) 
+[PASS] diff: constant and other-symbol derivatives are 0 
+[PASS] integrate: cos(x) -> sin(x) (documented) 
+[PASS] integrate: x*y w.r.t. x -> x**2*y/2 (documented) 
+[PASS] integrate: log(x) -> x*log(x) - x (documented) 
+[PASS] integrate: sqrt(1 + x) -> 2*(x + 1)**(3/2)/3 (documented) 
+[PASS] integrate: cross-check by differentiation (independent route) 
+[PASS] integrate: outside the slice raises, by name (exp(x**2)) 
+[PASS] series: exp(sin(x)) coeffs k=0..3 == [1, 1, 1/2, 0] (hand-derived above) 
+[PASS] series: exp(sin(x)) to O(x**4) == 1 + x + x**2/2 (documented) 
+[PASS] series: sin(x) coeffs k=0..5 == [0, 1, 0, -1/6, 0, 1/120] (hand) 
+[PASS] series: coeff_of extracts x**2 coefficient of the exp(sin(x)) series 
+[PASS] expand: (x + 1)**2 == x**2 + 2*x + 1 (binomial, by hand) 
+[PASS] simplify: sin**2(x) + cos**2(x) == 1 (Pythagoras, by hand) 
+[PASS] simplify: (x + 1)**2 - x**2 - 2*x == 1 (hand-worked) 
+[PASS] subs: (x**2 + 1) at x=3 == 10 (hand) 
+[PASS] field: record address is 256-bit hex 
+[PASS] field: resolve reconstructs the identical structure 
+[PASS] field: same expression landed twice -> two addresses, one identity 
+[PASS] field: live agreement verify_address on the record 
+[PASS] field: waveform trace round-trips through the record 
+[PASS] field: dispatch inside the 356 
+[PASS] field: coherence 1.0 and coherent vs the 0.5618 threshold 
+[PASS] field: waveform round-trip, no zero phase, identical bits advance 
+[PASS] field: phase_at(0) raises (zero does not exist) 
+[PASS] cross-process: child resolves the same structural identity 
+[PASS] cross-process: live agreement holds in the child 
+[PASS] cross-process: child can differentiate the resolved expression 
+
+50/50 checks passed

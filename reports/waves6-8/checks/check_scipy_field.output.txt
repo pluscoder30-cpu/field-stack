@@ -1,0 +1,34 @@
+[PASS] golden: min of (x-2)^2+1 at x=2 x=2.000000010519301
+[PASS] golden: f(min) == 1 fx=1.0
+[PASS] golden: result payload resolves to [x, fx] 
+[PASS] golden: min of x^2 at 0 
+[PASS] golden: min of cos at pi, -1 
+[PASS] golden: reversed bracket refused 
+[PASS] golden ratio re-export is phi 
+[PASS] convolve doc example == [0,1,2.5,4,1.5] [0.0, 1.0, 2.5, 4.0, 1.5]
+[PASS] convolve with delta 
+[PASS] convolve_address payload resolves 
+[PASS] lfilter_fir moving average 
+[PASS] convolve empty refused 
+[PASS] norm_cdf(0) == 0.5 
+[PASS] norm_cdf(1) table value 
+[PASS] norm_cdf(-1.96) table value 
+[PASS] norm_pdf(0) == 1/sqrt(2pi) 
+[PASS] norm_pdf(1) table value 
+[PASS] norm_cdf payload resolves 
+[PASS] describe textbook dataset {'record': 'describe', 'n': 8, 'mean': 5.0, 'var_population_ddof0': 4.0, 'var_sample_ddof1': 4.571428571428571, 'std_population_ddof0': 2.0}
+[PASS] csr arrays hand-read [1.0, 2.0, 3.0, 4.0, 5.0] [0, 2, 1, 0, 2] [0, 2, 3, 5]
+[PASS] csr todense round-trip 
+[PASS] csr matvec ones 
+[PASS] csr matvec [1,2,3] 
+[PASS] csr matvec wrong length refused 
+[PASS] csr ragged dense refused 
+[PASS] address is 256-bit hex 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] dispatch inside the 356 
+[PASS] waveform round-trip 
+[PASS] waveform never rests at zero phase 
+[PASS] coherence intact == 1.0 and above threshold 
+[PASS] cross-process persistence gate 
+
+32/32 PASS

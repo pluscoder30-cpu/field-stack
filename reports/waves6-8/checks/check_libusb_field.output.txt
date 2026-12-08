@@ -1,0 +1,43 @@
+[PASS] fixture: hand byte list == independent struct.pack construction 
+[PASS] le16(34 12) == 0x1234 == 4660 
+[PASS] le32(78 56 34 12) == 0x12345678 
+[PASS] bcd strings: 0x0200->2.00, 0x0100->1.00, 0x0110->1.10 
+[PASS] vid_pid_string(0x1234, 0x5678) == '1234:5678' 
+[PASS] device: bLength/type/bcdUSB 
+[PASS] device: class 0, bMaxPacketSize0 64 
+[PASS] device: VID 0x1234 / PID 0x5678 / vid_pid label 
+[PASS] device: bcdDevice 0x0100, string indices 1/2/3, 1 config 
+[PASS] config: wTotalLength 36 == byte length, 1 interface, value 1 
+[PASS] config: bmAttributes 0xC0 self-powered, no remote wakeup, MaxPower 50 -> 100 mA 
+[PASS] config: class-specific extra collected (4 B, type 0x24) 
+[PASS] config: parsed_length consumes all 36 bytes 
+[PASS] interface: number 0, one altsetting, class 0xFF, 2 endpoints 
+[PASS] endpoints: exactly 2, in descriptor order 
+[PASS] ep1: number 1 IN, bulk, wMaxPacketSize 512, interval 0 
+[PASS] ep1: max-packet decode size 512, additional 0, effective 512 
+[PASS] ep2: number 2 OUT, interrupt, wMaxPacketSize 64, interval 10 
+[PASS] endpoint arithmetic: 0x8f -> 15 IN; 0x00 -> 0 OUT 
+[PASS] transfer types: 0 control, 1 iso, 2 bulk, 3 interrupt (mask 0x03, 0xFE->bulk) 
+[PASS] max-packet hand case: raw 0x1200 -> size 512, additional 2, x3, effective 1536 
+[PASS] parse errors: wrong device type raises 
+[PASS] parse errors: truncated device descriptor raises 
+[PASS] parse errors: wTotalLength beyond supplied bytes raises 
+[PASS] parse errors: wrong config type raises 
+[PASS] parse errors: endpoint bLength < 7 raises 
+[PASS] waveform: direction bits [1,0] round-trip, no zero phase 
+[PASS] phase_at(0) raises: zero does not exist 
+[PASS] catalogue holds 2 devices 
+[PASS] identical descriptors land at distinct 256-bit field addresses 
+[PASS] enumeration numbers are payload data: labels 1.2 and 1.3, same vid_pid 
+[PASS] VID:PID label does not identify: find_by_vid_pid returns both devices 
+[PASS] device record carries the full parsed config tree 
+[PASS] direction waveform bits from the record == [1, 0] (IN, OUT) 
+[PASS] reparse from landed raw bytes reproduces the parse 
+[PASS] live agreement: verify_address on device, raw and state payloads 
+[PASS] dispatch inside the 356 
+[PASS] coherence threshold is 0.5618; intact device payload is coherent 
+[PASS] cross-process: catalogue adopted, both devices listed 
+[PASS] cross-process: direction bits and reparse resolve in the child 
+[PASS] cross-process: live agreement holds in the child 
+
+41/41 checks passed

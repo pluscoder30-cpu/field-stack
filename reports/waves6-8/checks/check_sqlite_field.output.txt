@@ -1,0 +1,38 @@
+[PASS] varint hand encodings (8 values, incl. the 9-byte form) 
+[PASS] varint hand decodings round back with exact byte counts 
+[PASS] varint matches the independent bit-chunking encoder on 14 probes 
+[PASS] varint decode inverts the independent encoder on all probes 
+[PASS] varint decode at an offset inside a buffer 
+[PASS] varint refuses -1 and 2**64 (unsigned 64-bit only) 
+[PASS] truncated varint raises 
+[PASS] record hand encodings (13 rows, every storage class) [7, 'one']->030113076f6e65; [2, 'two']->0301130274776f; [300, 'three']->030217012c7468726565
+[PASS] record hand decodings invert all 13 
+[PASS] record round-trip on a mixed row (null/ints/float/blob/utf-8 text) 
+[PASS] leaf page equals the hand-assembled 512 bytes exactly 
+[PASS] leaf page header: type 0x0d, 3 cells, content start 482 
+[PASS] leaf page parses back to the three rows 
+[PASS] page 0 rowid refusal: a row with rowid 0 raises 
+[PASS] oversized row raises (overflow pages omitted by name) 
+[PASS] field-built leaf page is byte-identical to the oracle's page 2 
+[PASS] field parser reads the oracle's page 2 to the same rows 
+[PASS] oracle page 1 header: page_size 512, UTF-8 (encoding 1), schema format 4 {'page_size': 512, 'write_version': 1, 'read_version': 1, 'file_change_counter': 2, 'database_size_pages': 2, 'schema_cookie': 1, 'schema_format': 4, 'text_encoding': 1}
+[PASS] oracle page 1 (offset-100 header) holds one sqlite_schema row for table t [(1, ['table', 't', 't', 2, 'CREATE TABLE t(a INTEGER, b TEXT)'])]
+[PASS] page 0 refused on put (SQLite has no page 0; steps start at 1) 
+[PASS] page 0 refused on get 
+[PASS] pages land at distinct 256-bit addresses 
+[PASS] pages resolve back byte-exact 
+[PASS] page numbers are [1, 2, 3] — no page 0 exists in the store 
+[PASS] superseding page 2 lands a NEW address (no in-place patch) 
+[PASS] the superseded page payload still resolves at its old address 
+[PASS] write history bits: three first landings then one supersession 
+[PASS] history rides the waveform and round-trips 
+[PASS] waveform: no zero phase; phase_at(0) raises 
+[PASS] live agreement: verify_address on a page and on the state record 
+[PASS] coherence: intact page measures 1.0, threshold is 0.5618 
+[PASS] dispatch inside the 356 units 
+[PASS] dynamic addressing: the same page bytes land again at a new address 
+[PASS] cross-process: adopted store sees pages [1, 2, 3, 4] 
+[PASS] cross-process: page 2 parses to the superseding row in the child 
+[PASS] cross-process: history bits and live agreement hold in the child 
+
+36/36 checks passed

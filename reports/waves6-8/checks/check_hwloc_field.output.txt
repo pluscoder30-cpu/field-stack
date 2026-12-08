@@ -1,0 +1,37 @@
+[PASS] bitmap_and hand-computed 
+[PASS] bitmap_or hand-computed 
+[PASS] bitmap_xor hand-computed 
+[PASS] bitmap weight/first/last 
+[PASS] bitmap set/clr/isset 
+[PASS] bitmap_singlify keeps first bit only 
+[PASS] empty bitmap: first/last are None, weight 0 
+[PASS] landed bitmap resolves identical 
+[PASS] hand machine object count is 21 len=21
+[PASS] hand machine counts by type 
+[PASS] hand machine depth is 6 (machine..pu) 
+[PASS] root is machine gp1 logical0 
+[PASS] PU logical->os_index interleaving, by hand {0: 0, 1: 4, 2: 1, 3: 5, 4: 2, 5: 6, 6: 3, 7: 7}
+[PASS] get_pu_by_os_index(5) is logical 3, gp 11 {'attrs': {}, 'children_gp': [], 'cpuset': [5], 'gp_index': 11, 'kind': 'hwloc_obj', 'logical_index': 3, 'os_index': 5, 'parent_gp': 9, 'type': 'pu'}
+[PASS] PU logical 6 is os 3, gp 20 
+[PASS] missing PU os_index returns None 
+[PASS] package A cpuset by hand [0, 1, 4, 5]
+[PASS] package B cpuset by hand 
+[PASS] core cpusets by hand 
+[PASS] machine cpuset is all 8 PUs, weight 8 
+[PASS] tree cpuset algebra: disjoint packages, union = machine 
+[PASS] L3 #1 attrs + parentage 
+[PASS] object address is 256-bit hex and verifies live 
+[PASS] unknown object type refused 
+[PASS] constitution has machine + 356 units 
+[PASS] constitution unit kinds are 4 GPU + 96 core + 256 aux {'field_gpu': 4, 'field_core': 96, 'field_aux': 256}
+[PASS] unit numbering matches the layer's dispatch numbering 
+[PASS] every constitution unit address verifies + dispatches inside the 356 
+[PASS] phase_at(0) raises — zero does not exist 
+[PASS] waveform round-trip, phases never rest 
+[PASS] coherence of intact topology record is 1.0 and passes 0.5618 
+[PASS] persistence gate: fresh process resolves same topology unchanged 21
+3
+[0, 1, 4, 5]
+af4091bfbcc5a37da8fc2123e501911392b4c6e3a9986eaa4408cd0f346a9272
+
+RESULT: ALL PASS

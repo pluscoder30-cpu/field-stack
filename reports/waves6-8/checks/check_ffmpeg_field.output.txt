@@ -1,0 +1,45 @@
+[PASS] av_reduce 6/8 == (3,4,exact) 
+[PASS] av_reduce 355/113 max=100 == (22,7,inexact) 
+[PASS] av_add_q 1/2+1/3 == 5/6 
+[PASS] av_sub_q 1/2-1/3 == 1/6 
+[PASS] av_mul_q 2/3*3/4 == 1/2 
+[PASS] av_div_q (1/2)/(3/4) == 2/3 
+[PASS] av_cmp_q signs 
+[PASS] av_inv_q / av_q2d 
+[PASS] av_d2q 0.5 == 1/2, 1.5 == 3/2 
+[PASS] av_gcd_q (1/6,1/10) == 1/30 
+[PASS] av_nearer_q picks 1/4 over 1/2 for 1/3 
+[PASS] av_find_nearest_q_idx == 2 
+[PASS] av_rescale_rnd doc example UP == 2 
+[PASS] av_rescale_rnd modes on 3/2 
+[PASS] av_rescale_rnd negatives 
+[PASS] av_rescale_rnd PASS_MINMAX passthrough 
+[PASS] av_rescale big exact 
+[PASS] av_rescale_q 90kHz -> 1kHz 
+[PASS] av_compare_ts equal / less 
+[PASS] crc32_ieee_le check value 0xCBF43926 
+[PASS] av_crc raw LE, no final xor 
+[PASS] crc table entry [1] == 0x77073096 
+[PASS] av_crc CCITT-FALSE check value 0x29B1 
+[PASS] format record lands and is found by name 
+[PASS] absent format is None (no null registry) 
+[PASS] codec record found by name 
+[PASS] stream record: position 1, stock index 0 as data 
+[PASS] stream position 0 refused (zero does not exist) 
+[PASS] packet round-trips whole, size from the record 
+[PASS] packet pts in seconds == 1.0 
+[PASS] payload_crc32 over packet body 
+[PASS] missing timestamp is absence (None), not AV_NOPTS_VALUE 
+[PASS] zero-length packet refused 
+[PASS] frame planes recovered by recorded lengths 
+[PASS] container record: format + streams by address 
+[PASS] registry holds the format + codec records 
+[PASS] address is 256-bit hex 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] dispatch inside the 356 
+[PASS] waveform round-trip 
+[PASS] waveform never rests at zero phase 
+[PASS] coherence intact == 1.0 and above threshold 
+[PASS] cross-process persistence gate 
+
+43/43 PASS

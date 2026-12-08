@@ -1,0 +1,35 @@
+[PASS] cloud lands 5 point payloads + manifest entries=6
+[PASS] cloud resolves to the landed points [[0.0, 0.0, 0.0], [0.2, 0.4, 0.2], [1.5, 0.0, 0.0], [1.7, 0.2, 0.0], [0.0, 2.0, 0.0]]
+[PASS] single point resolves alone (sensor reading) {'kind': 'point', 'cloud': 'sensor_scan', 'index': 2, 'xyz': [1.5, 0.0, 0.0]}
+[PASS] point address verifies (live agreement) 
+[PASS] point coherence is 1.0 vs 0.5618 threshold 
+[PASS] dispatch inside the 356 units {'unit': 165, 'kind': 'field_aux', 'of_total': 356, 'phase': 4.494832821367957}
+[PASS] waveform round-trip 
+[PASS] waveform never sits at zero phase 
+[PASS] identical bits still advance (dynamic waveform) 
+[PASS] phase_at(0) raises (zero does not exist) 
+[PASS] voxel keys by hand [(0, 0, 0), (0, 2, 0), (2, 0, 0)]
+[PASS] voxel averages by hand [[0.1, 0.2, 0.1], [0.0, 2.0, 0.0], [1.6, 0.1, 0.0]]
+[PASS] voxel counts by hand [2, 1, 2]
+[PASS] downsampled cloud is itself a landed record 
+[PASS] voxel_size 0 refused 
+[PASS] knn hand order/distances2 [2, 1, 0, 3] [5.0, 9.0, 25.0, 36.0]
+[PASS] radius hand result [2, 1]
+[PASS] knn matches independent brute force brute=[2, 1, 0, 3]
+[PASS] knn(1) off-origin matches brute force tree=[2] brute=2
+[PASS] sor neighbour means by hand [0.5, 0.5, 0.5, 0.5, 5.0]
+[PASS] sor cloud mean by hand 1.4
+[PASS] sor std_dev by hand (Bessel) 2.0124611797498106
+[PASS] sor threshold by hand 3.4124611797498106
+[PASS] sor removes exactly the planted outlier [0, 1, 2, 3]
+[PASS] sor inlier cloud resolves [[0.0, 0.0, 0.0], [1.0, 0.0, 0.0], [2.0, 0.0, 0.0], [3.0, 0.0, 0.0]]
+[PASS] icp step rotation = +90deg about z [[2.220446049250313e-16, -1.0, 0.0], [1.0, 2.220446049250313e-16, 0.0], [0.0, 0.0, 1.0]]
+[PASS] icp step translation = (1,2,3) [0.9999999999999999, 2.0, 3.0]
+[PASS] icp step maps source onto target 
+[PASS] icp fitness = 1.0 1.0
+[PASS] icp inlier_rmse = 0.0 1.962615573354719e-17
+[PASS] icp recovered translation = (-0.1,0,0) t=(-0.10000000000000003,0.0,0.0)
+[PASS] icp result is a landed record 
+[PASS] cross-process: child resolves the cloud and re-derives the downsample rc=0 
+
+ALL PASS

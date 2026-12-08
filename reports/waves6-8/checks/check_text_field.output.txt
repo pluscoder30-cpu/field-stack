@@ -1,0 +1,36 @@
+[PASS] 26.6 encode: 1.5->96, 2.25->144, -0.5->-32 
+[PASS] 26.6 decode: 96 -> 3/2 
+[PASS] 26.6 add/sub: 96+144=240, 144-96=48 
+[PASS] 26.6 mul: 1.5 * 2.25 = 3.375 (raw 216) 
+[PASS] 26.6 div: 2.25 / 1.5 = 1.5 (raw 96) 
+[PASS] 26.6 encode of 1/3 raises (not 1/64-exact) 
+[PASS] 26.6 div by zero raw raises 
+[PASS] 26.6 point scale: (32, 64) -> (2048, 4096) 
+[PASS] leaf expands to 2 quad segments 
+[PASS] leaf seg1 midpoint B(1/2) = (32, 32) 
+[PASS] leaf seg2 midpoint B(1/2) = (32, -32) 
+[PASS] consecutive offs imply on at midpoint (40,40) 
+[PASS] contour starting off starts at last on (64,64), implied end (32,0) 
+[PASS] square expands to 4 line segments (closing segment included) 
+[PASS] font address is 256-bit hex 
+[PASS] font round-trip: cmap + SFNT table directory resolve as landed 
+[PASS] font landing rejects a cmap glyph with no advance 
+[PASS] leaf bbox = (0, -32, 64, 32) (hand-worked) 
+[PASS] leaf signed area = -8192/3 (hand-worked) 
+[PASS] square signed area = 4096, bbox (0,0,64,64) 
+[PASS] 'fi' shapes to the ligature glyph 12, cluster 0, advance 450 
+[PASS] 'fi' total advance = 450 
+[PASS] 'AV' kern: advances [520, 600], clusters [0, 1], total 1120 
+[PASS] 'fiAV': glyphs [12, 20, 21], clusters [0, 2, 3], total 1570 
+[PASS] unmapped character raises (never glyph 0 / .notdef) 
+[PASS] single 'f' shapes unligatured, advance 300 
+[PASS] landed buffer resolves with the hand-worked items 
+[PASS] buffer ligature bits ride the waveform: [1, 0, 0] 
+[PASS] live agreement: verify_address(font) 
+[PASS] coherence: intact font = 1.0, coherent vs 0.5618 
+[PASS] dispatch inside the 356 units 
+[PASS] no zero state: phase_at(0) raises 
+[PASS] dynamic addressing: identical font lands at a new address, both resolve 
+[PASS] cross-process persistence gate (font, outline, buffer resolve and shape in a child process) 
+
+ALL PASS

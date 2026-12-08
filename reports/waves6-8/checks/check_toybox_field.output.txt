@@ -1,0 +1,46 @@
+[PASS] ls lists names sorted ['empty', 'greeting', 'nums']
+[PASS] ls -l analogue carries sizes [('empty', 0), ('greeting', 12), ('nums', 14)]
+[PASS] file address is 256-bit hex c0e3227e0692a1a6…
+[PASS] dispatch resolves within the 356 {'unit': 130, 'kind': 'field_aux', 'of_total': 356, 'phase': 2.1775287741997005}
+[PASS] read resolves byte-identical 
+[PASS] cat concatenates in argument order 
+[PASS] cat of one file is the file 
+[PASS] echo joins with spaces + newline 
+[PASS] echo -n analogue 
+[PASS] echo with no args is a bare newline 
+[PASS] echo_e interprets escapes 
+[PASS] printf %s=%d 
+[PASS] printf %c from codepoint 
+[PASS] printf %% is a literal percent 
+[PASS] printf format reused until args exhausted 
+[PASS] printf unsupported specifier raises 
+[PASS] printf missing argument raises 
+[PASS] wc nums {'lines': 3, 'words': 3, 'bytes': 14}
+[PASS] wc greeting 
+[PASS] wc empty payload 
+[PASS] head 2 
+[PASS] head default exceeds file -> whole file 
+[PASS] tail 1 
+[PASS] tail 2 
+[PASS] basename 
+[PASS] basename strips trailing slash 
+[PASS] dirname 
+[PASS] dirname of bare name is . 
+[PASS] dirname of root-level file is / 
+[PASS] field true succeeds 
+[PASS] field false does not succeed 
+[PASS] false state is the low phase of the waveform phase=4.341574 low=4.341574
+[PASS] true state is the antiphase (low + pi) phase=1.199982 high=1.199982
+[PASS] no resting value: neither phase is 0 or a stored integer 
+[PASS] module-level field_true/field_false agree 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] phase_at(0) raises — zero does not exist 
+[PASS] waveform round-trip over landed phases 5 distinct phases for 5 bits — consecutive identical bits still advance
+[PASS] coherence of intact payload is 1.0 and passes 0.5618 
+[PASS] persistence gate: fresh process resolves same directory unchanged ['empty', 'greeting', 'nums']
+b'hello field\none\ntwo\nthree\n'
+{'lines': 3, 'words': 3, 'bytes': 14}
+True
+4fa05e24642dde952ac3f75c98034a116704530d646d168fc5f8719f0028988a
+
+RESULT: ALL PASS

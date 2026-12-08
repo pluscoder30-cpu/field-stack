@@ -1,0 +1,35 @@
+[PASS] node address is 256-bit hex 
+[PASS] graph holds 7 nodes / 6 edges 
+[PASS] BFS order from A == hand [A,B,C,D,E,F,G] 
+[PASS] BFS edges == hand discovery order 
+[PASS] DFS preorder from A == hand [A,B,D,E,G,C,F] 
+[PASS] DFS from leaf G == hand [G,E,B,A,C,F,D] 
+[PASS] degree centrality: B=0.5, A=1/3, G=1/6 (hand) 
+[PASS] fixture 1 is connected 
+[PASS] Dijkstra dist == hand {A:0,C:1,B:3,D:4,E:7} {'A': 0.0, 'B': 3.0, 'C': 1.0, 'D': 4.0, 'E': 7.0}
+[PASS] Dijkstra path to E == hand A-C-B-D-E 
+[PASS] Dijkstra path to B == A-C-B 
+[PASS] edge attrs resolved from payload: A-B weight 4 
+[PASS] path5 betweenness raw == hand {A:0,B:3,C:4,D:3,E:0} {'A': 0.0, 'B': 3.0, 'C': 4.0, 'D': 3.0, 'E': 0.0}
+[PASS] path5 betweenness normalized == hand {B:0.5,C:2/3,D:0.5} 
+[PASS] square betweenness raw == hand 0.5 for every node (split paths) {'A': 0.5, 'B': 0.5, 'C': 0.5, 'D': 0.5}
+[PASS] square betweenness normalized == hand 1/6 for every node 
+[PASS] components == hand [{A..G},{H,I},{J}] [['A', 'B', 'C', 'D', 'E', 'F', 'G'], ['H', 'I'], ['J']]
+[PASS] number_connected_components == 3 
+[PASS] extended graph is not connected 
+[PASS] live agreement: verify_address(node A) 
+[PASS] coherence of node payload == 1.0 and >= threshold 
+[PASS] dispatch inside the 356 units 
+[PASS] waveform round-trip on build bits 
+[PASS] waveform has no zero phase and identical bits still advance 
+[PASS] phase_at(0) raises (zero does not exist) 
+[PASS] re-landing same label lands a NEW address, both resolve (dynamic addressing) 
+[PASS] node attrs carried in payload 
+[PASS] non-string label refused 
+[PASS] persistence gate: child process adopts weighted graph from state address 
+[PASS] persistence gate: child reproduces hand Dijkstra dist and path 
+[PASS] persistence gate: child BFS on weighted graph == [A,B,C,D,E] (adjacency order) 
+[PASS] persistence gate: child betweenness C on weighted fixture (unweighted) == 2 by hand 2.0
+
+failures: []
+ALL CHECKS PASSED

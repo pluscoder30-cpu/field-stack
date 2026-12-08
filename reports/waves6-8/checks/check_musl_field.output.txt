@@ -1,0 +1,55 @@
+[PASS] strlen reads recorded length 
+[PASS] embedded zero byte is data, strlen==4 
+[PASS] resolve round-trips embedded zero 
+[PASS] strnlen caps at n 
+[PASS] no terminator appended 
+[PASS] strcmp continues past embedded zero 
+[PASS] strcmp abc<abd == -1 
+[PASS] strcmp equal == 0 
+[PASS] strcmp prefix shorter == -1 
+[PASS] strncmp n=2 equal 
+[PASS] memcmp first diff 
+[PASS] strcasecmp folds 
+[PASS] strncasecmp folds + caps 
+[PASS] strcpy lands an independent equal copy 
+[PASS] strncpy pads as data, recorded length 5 
+[PASS] strcat foo+bar 
+[PASS] strncat takes 2 of bar 
+[PASS] memset lands filled payload 
+[PASS] memset of length 0 refused (no zero-length resting state) 
+[PASS] memchr first 'l' at 2 
+[PASS] memrchr last 'l' at 9 
+[PASS] memchr absent is None (no null pointer) 
+[PASS] strstr 'world' at 6 
+[PASS] strstr absent is None 
+[PASS] strspn aabbc over {a,b} == 4 
+[PASS] strcspn aabbc before c == 4 
+[PASS] strpbrk first of {o,l} in hello is l at 2 
+[PASS] tokenize skips empty tokens (no in-place NUL writes) 
+[PASS] isalpha/isdigit/isalnum 
+[PASS] isspace tab, iscntrl DEL, ispunct '!' 
+[PASS] isxdigit 'f', not 'g' 
+[PASS] tolower A->a, toupper a->A 
+[PASS] ctype_b verbatim table 
+[PASS] classify payload bytes 
+[PASS] fabs/copysign/signbit 
+[PASS] floor/ceil/trunc on -1.5 
+[PASS] round half away from zero 
+[PASS] rint half to even 
+[PASS] lround 
+[PASS] fmax/fmin NaN rules 
+[PASS] fmax signed zero 
+[PASS] fdim 
+[PASS] fmod/remainder 
+[PASS] frexp/ldexp/modf 
+[PASS] sqrt/hypot/cbrt 
+[PASS] fpclassify 
+[PASS] address is 256-bit hex 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] dispatch inside the 356 
+[PASS] waveform round-trip 
+[PASS] waveform never rests at zero phase 
+[PASS] coherence intact == 1.0 and above threshold 
+[PASS] cross-process persistence gate 
+
+53/53 PASS

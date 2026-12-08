@@ -1,0 +1,41 @@
+PASS face normals match hand values
+PASS double areas = [1,1,1,sqrt3]
+PASS areas = [.5,.5,.5,sqrt3/2]
+PASS area-weighted vertex normals match hand values
+PASS angle-weighted vertex normals match independent accumulation
+PASS uniform-weighted vertex normals match independent accumulation
+PASS cotmatrix entries match hand values
+PASS cotmatrix entries match independent angle route
+PASS cotmatrix matches hand-assembled Laplacian
+PASS cotmatrix rows sum to 0
+PASS cotmatrix is symmetric
+PASS barycentric mass diag matches hand values
+PASS barycentric mass diag sums to total area
+PASS full mass M00 = 1/4
+PASS full mass M11 = (2+sqrt3)/12
+PASS full mass M01 = 1/12
+PASS full mass M12 = (1+sqrt3)/24
+PASS full mass total = total area
+PASS unknown weighting refused
+PASS mesh state landed at a 256-bit address
+PASS resolved mesh reproduces hand-listed V
+PASS resolved mesh reproduces hand-listed F
+PASS face table entries are addresses, not row numbers
+PASS identical vertex payload lands at a new address (dynamic addressing)
+PASS face-table waveform carriage decodes to the table's bits
+PASS phase_at(0) raises (no zero)
+PASS landed vertex normals match hand values
+PASS landed cotmatrix matches hand values
+PASS landed mass diag matches hand values
+PASS landed results resolve back from their addresses
+PASS live agreement holds for state, vertices, faces, results
+PASS coherence of intact mesh state = 1.0
+PASS is_coherent vs 0.5618 threshold
+PASS dispatch inside the 356 units
+PASS cross-process: child adopts mesh from state address
+PASS cross-process: child reproduces L00 = -3
+PASS cross-process: child reproduces L11 = -(1+1/sqrt3)
+PASS cross-process: child reproduces mass diag v0 = 1/2
+PASS cross-process: live agreement and coherence hold in child
+
+39/39 checks passed

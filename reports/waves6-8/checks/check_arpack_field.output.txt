@@ -1,0 +1,40 @@
+[PASS] symmetric_eig [[2,1],[1,2]]: values {3, 1} (hand) 
+[PASS] symmetric_eig: eigenvector for 3 is (1,1)/sqrt(2) up to sign 
+[PASS] nonsym Arnoldi: basis == [(0,1), (1,0)] (hand) 
+[PASS] nonsym Arnoldi: H == [[3,0],[2,1]] (hand) 
+[PASS] nonsym Arnoldi: basis orthonormal (V^T V = I, own loops) 
+[PASS] nonsym Arnoldi: bits [1,0], breakdown, 2 steps 
+[PASS] nonsym Arnoldi: A V - V H == 0 (exact factorization, own loops) 
+[PASS] nonsym Arnoldi: residual_norm == 0 at breakdown 
+[PASS] Lanczos A3: basis == [e1, e2, e3] (hand) 
+[PASS] Lanczos A3: H == A3 exactly (hand: alphas 2, betas 1) 
+[PASS] Lanczos A3: build bits [1, 1, 0] 
+[PASS] Lanczos A3: Ritz values == closed form [2+sqrt2, 2, 2-sqrt2] 
+[PASS] Lanczos A3: top Ritz vector == (1, sqrt2, 1)/2 up to sign 
+[PASS] Lanczos A3: true residuals < 1e-9 (own loops), bounds == 0 
+[PASS] Lanczos A3 m=2: Ritz values == [3, 1] (hand, T = [[2,1],[1,2]]) 
+[PASS] Lanczos A3 m=2: bound == true residual == 1/sqrt(2) (hand) 
+[PASS] RCI: IDO trace == [-1, 1, 1, 1, 99] (documented protocol), 4 matvecs [-1, 1, 1, 1, 99]
+[PASS] RCI: T[0][0] == 2.8 and T[0][1] == sqrt(0.56) (hand) T00=2.800000 T01=0.748331
+[PASS] RCI: Lanczos basis orthonormal (own loops) 
+[PASS] RCI: A V == V T to < 1e-9 with beta_m < 1e-9 (breakdown) maxdiff=4.44e-16 beta=1.29e-32
+[PASS] RCI: NEV=2 Ritz values == [2+sqrt2, 2] (closed form), bounds < 1e-9 
+[PASS] RCI eigenvector start: trace == [-1, 1, 99] 
+[PASS] RCI eigenvector start: Ritz value 2+sqrt2, vector (1,sqrt2,1)/2 up to sign 
+[PASS] waveform round-trip: bits [1,1,0] decode back 
+[PASS] waveform: no zero phase, identical bits still advance 
+[PASS] phase_at(0) raises: zero does not exist 
+[PASS] dynamic: identical run lands at a new state address, same H 
+[PASS] live agreement: verify_address on state and a basis payload 
+[PASS] dispatch inside the 356 
+[PASS] coherence threshold 0.5618; intact state measures 1.0 and is coherent 
+[PASS] zero starting vector raises (arnoldi) 
+[PASS] ritz_pairs on a nonsymmetric H raises (Schur extraction omitted by name) 
+[PASS] driver refuses NEV >= NCV (dsaupd's documented bounds) 
+[PASS] driver: no Ritz pairs before IDO = 99 
+[PASS] arnoldi refuses m = 0 (steps start at 1) 
+[PASS] cross-process: adopted factorization reproduces H == A3 
+[PASS] cross-process: Ritz values == closed form, build bits [1,1,0] 
+[PASS] cross-process: live agreement holds in the child 
+
+38/38 checks passed

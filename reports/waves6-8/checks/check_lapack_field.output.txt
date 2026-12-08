@@ -1,0 +1,54 @@
+PASS  field layer md5 is the canonical v2
+PASS  phase_at(0) raises (no zero state)
+PASS  waveform round-trip
+PASS  waveform has no zero phase
+PASS  identical bits still advance (waveform moves)
+PASS  dgetrf info == 0
+PASS  dgetrf ipiv == [3,3,3] (hand)
+PASS  dgetrf packed LU == hand LU
+PASS  P·A == L·U (independent matmul)
+PASS  dgetrs b=(7,19,49) -> (1,2,3)
+PASS  dgetrs two RHS -> (1,2,3) and (0,1,0)
+PASS  dgetrf singular [[1,2],[2,4]] -> info == 2
+PASS  QR: |R11| == sqrt(2) (hand)
+PASS  QR: R12 == 0 (hand)
+PASS  QR: |R22| == sqrt(3) (hand)
+PASS  QR: R is upper trapezoidal
+PASS  QR: Q^T Q == I3 (independent, full m×m Q)
+PASS  QR: Q·R == A (independent)
+PASS  QR: tau has min(m,n)=2 entries
+PASS  QR: packed form carries R on/above the diagonal
+PASS  dsyev [[2,1],[1,2]] eigenvalues == [1, 3]
+PASS  dsyev eigenvector for 1 is +-(1,-1)/sqrt(2) (hand, up to sign)
+PASS  dsyev eigenvector for 3 is +-(1,1)/sqrt(2) (hand, up to sign)
+PASS  dsyev Z^T Z == I (independent)
+PASS  dsyev 3x3 eigenvalues == [2, 4, 5]
+PASS  dgesvd [[1,1],[0,1]] s == (phi, 1/phi) (hand)
+PASS  dgesvd U·Sigma·V^T == A (independent)
+PASS  dgesvd U^T U == I (independent)
+PASS  dgesvd V^T V == I (independent)
+PASS  dgesvd 3x2 s == (sqrt(3), 1) (hand)
+PASS  dgesvd 2x3 (transposed road) s == (sqrt(3), 1) (hand)
+PASS  dgesvd 2x3 U·Sigma·V^T == A (independent)
+PASS  A: verify_address (live agreement)
+PASS  A: coherence 1.0 >= 0.5618 threshold
+PASS  A: dispatch inside the 356 units
+PASS  LU: verify_address (live agreement)
+PASS  LU: coherence 1.0 >= 0.5618 threshold
+PASS  LU: dispatch inside the 356 units
+PASS  IPIV: verify_address (live agreement)
+PASS  IPIV: coherence 1.0 >= 0.5618 threshold
+PASS  IPIV: dispatch inside the 356 units
+PASS  Q: verify_address (live agreement)
+PASS  Q: coherence 1.0 >= 0.5618 threshold
+PASS  Q: dispatch inside the 356 units
+PASS  Z: verify_address (live agreement)
+PASS  Z: coherence 1.0 >= 0.5618 threshold
+PASS  Z: dispatch inside the 356 units
+PASS  coherence threshold is his 0.5618
+PASS  persistence child ran
+PASS  persistence: LU resolved cross-process, LU[0][0] == 8 (hand)
+PASS  persistence: IPIV resolved cross-process == [3,3,3]
+PASS  persistence: verify_address cross-process
+
+ALL CHECKS PASSED

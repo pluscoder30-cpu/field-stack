@@ -1,0 +1,53 @@
+[PASS] RectEmpty: None is empty (SDL's !r case) 
+[PASS] RectEmpty: w=0 is empty 
+[PASS] RectEmpty: negative h is empty 
+[PASS] RectEmpty: (0,0,10,10) is not empty 
+[PASS] RectEquals: identical rects equal, shifted not 
+[PASS] HasIntersection: overlapping (0,0,10,10)x(5,5,10,10) 
+[PASS] HasIntersection: edge-touching is NOT intersection 
+[PASS] HasIntersection: disjoint is not intersection 
+[PASS] IntersectRect: overlap -> (5,5,5,5), True (5, 5, 5, 5)
+[PASS] IntersectRect: edge-touching writes (10,0,0,10), False (10, 0, 0, 10)
+[PASS] IntersectRect: disjoint writes raw (10,10,-6,-6), False (10, 10, -6, -6)
+[PASS] IntersectRect: negative origin overlap -> (0,0,5,5), True (0, 0, 5, 5)
+[PASS] UnionRect: overlap -> (0,0,15,15) 
+[PASS] UnionRect: disjoint -> (0,0,6,8) 
+[PASS] UnionRect: empty A -> B verbatim (SDL special case) 
+[PASS] UnionRect: empty B -> A verbatim (SDL special case) 
+[PASS] UnionRect: both empty -> (0,0,0,0) (SDL_zerop) 
+[PASS] EnclosePoints: (1,2),(5,3),(-2,7) -> (-2,2,8,6), True (-2, 2, 8, 6)
+[PASS] EnclosePoints: clipped to one surviving point -> (1,2,1,1), True (1, 2, 1, 1)
+[PASS] EnclosePoints: no point survives clip -> False 
+[PASS] EnclosePoints: empty point list raises 
+[PASS] PointInRect: (9,9) in (0,0,10,10); (10,10) not (half-open) 
+[PASS] landed rect records resolve back to their rects 
+[PASS] intersection computed over resolved payloads -> (5,5,5,5) 
+[PASS] live agreement on landed rect records 
+[PASS] dispatch of a rect record is inside the 356 units 
+[PASS] expand tables match the independent floor(v*255/max) replication lookup_3[16]=131 lookup_2[16]=64 lookup_2[21]=85
+[PASS] ARGB8888 0xFF804020 -> RGB565 0x8204 (hand-packed) 0x8204
+[PASS] RGB565 0x8204 -> ARGB8888 0xFF834020 (SDL expand, not bit replication) 0xff834020
+[PASS] primaries pack exactly: red F800, green 07E0, blue 001F, white FFFF 
+[PASS] primaries round-trip exactly through 565 
+[PASS] RGB565 black unpacks to opaque black 0xFF000000 (alpha 255, no alpha bits) 
+[PASS] alpha is dropped packing to 565: 0x00804020 packs as 0x8204 too 
+[PASS] landed conversion record carries source/format/result 
+[PASS] SDL_EventType values match include/SDL_events.h 
+[PASS] event_type_name: named types and the user range 
+[PASS] empty queue polls None (absence at the API edge, no landed zero event) 
+[PASS] push lands distinct event records; queue length 3 
+[PASS] peek shows FIFO order without removing 
+[PASS] poll 1: the KEYDOWN record, fields intact 
+[PASS] poll 2: the MOUSEMOTION record (FIFO, not LIFO) 
+[PASS] op log bits: push,push,push,poll,poll = [1,1,1,0,0] [1, 1, 1, 0, 0]
+[PASS] push of an out-of-range type raises 
+[PASS] op-log waveform round-trips to the same bits 
+[PASS] waveform advances on identical bits and never sits at zero phase 
+[PASS] phase_at(0) raises — steps start at 1 
+[PASS] identical rect lands at a NEW dynamic address; both resolve 
+[PASS] coherence: queue state measures 1.0 and is_coherent vs 0.5618 
+[PASS] cross-process: adopted queue polls the remaining SDL_QUIT record (FIFO completes) 
+[PASS] cross-process: queue drains to empty in the child 
+[PASS] cross-process: live agreement holds in the child 
+
+51/51 checks passed

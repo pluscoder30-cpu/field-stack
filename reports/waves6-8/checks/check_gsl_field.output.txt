@@ -1,0 +1,51 @@
+[PASS] J0(0.0) == tabulated 1.0 got 1.0
+[PASS] J0(1.0) == tabulated 0.7651976865579666 got 0.7651976865579666
+[PASS] J0(2.0) == tabulated 0.22389077914123562 got 0.22389077914123562
+[PASS] J0(5.0) == tabulated -0.17759677131433826 got -0.17759677131433846
+[PASS] J0(10.0) == tabulated -0.24593576445134832 got -0.2459357644513713
+[PASS] J1(1.0) == tabulated 0.4400505857449335 got 0.44005058574493355
+[PASS] J1(2.0) == tabulated 0.5767248077568734 got 0.5767248077568736
+[PASS] J1(5.0) == tabulated -0.3275791375914652 got -0.3275791375914651
+[PASS] J1(10.0) == tabulated 0.04347274616886144 got 0.04347274616879089
+[PASS] J0 result is a landed record resolving to its value 
+[PASS] erf(0.5) == tabulated 0.5204998778130465 got 0.5204998778130465
+[PASS] erf(1.0) == tabulated 0.8427007929497149 got 0.8427007929497148
+[PASS] erf(1.5) == tabulated 0.9661051464753108 got 0.9661051464753108
+[PASS] erf(2.0) == tabulated 0.9953222650189527 got 0.9953222650189532
+[PASS] erf(-1) == -erf(1) tabulated 
+[PASS] erf(0.25) cross-check vs math.erf (independent route) field 0.2763263901682369 vs stdlib 0.2763263901682369
+[PASS] erf(0.75) cross-check vs math.erf (independent route) field 0.711155633653515 vs stdlib 0.7111556336535151
+[PASS] erf(3.0) cross-check vs math.erf (independent route) field 0.9999779095029918 vs stdlib 0.9999779095030014
+[PASS] MINSTD seed 1: first 10 == published Park & Miller sequence [16807, 282475249, 1622650073, 984943658, 1144108930, 470211272, 101027544, 1457850878, 1458777923, 2007237709]
+[PASS] MINSTD first 10 == independent Schrage replication 
+[PASS] MINSTD x_10001 == 1043618065 (Park & Miller's published check) got 1043618065
+[PASS] MINSTD state never hits 0 or m over 10000 draws (no zero state) 
+[PASS] MINSTD uniform() first draw == 16807/2147483647 
+[PASS] MINSTD seed 0 refused with GSL_EINVAL (zero does not exist) 
+[PASS] RNG state advance lands a NEW state payload (no in-place mutation) 
+[PASS] Norris fit_linear c0 == upstream fit/test.c expected got -0.2623230737740414
+[PASS] Norris fit_linear c1 == upstream fit/test.c expected got 1.0021168180204545
+[PASS] Norris cov00 == (0.232818234301152)^2 (upstream test) got 0.054204330223107375
+[PASS] Norris cov01 == -7.74327536339570e-05 (upstream test) got -7.743275363156584e-05
+[PASS] Norris cov11 == (0.429796848199937e-03)^2 (upstream test) got 1.8472533072260316e-07
+[PASS] hand-worked fit: c0=0.5, c1=0.6, sumsq=0.2 
+[PASS] hand-worked fit: cov00=0.15, cov01=-0.05, cov11=0.02 
+[PASS] fit_mul upstream-test dataset: c1 == 8/11 == 0.727272727272727 got 0.7272727272727273
+[PASS] fit_mul cov11 == (0.420827318078432e-01)^2 (upstream test) got 0.0017709563164108584
+[PASS] fit_linear with constant x raises GSL_ESING (21) 
+[PASS] gsl_strerror(1) == 'input domain error' (err/strerror.c) 
+[PASS] gsl_strerror(21) == 'apparent singularity detected' 
+[PASS] an error is a landed record: resolves with reason/code/strerror 
+[PASS] error record passes live agreement (verify_address) 
+[PASS] waveform round-trip: bits [0,0,1] decode back 
+[PASS] waveform: no zero phase, identical bits still advance 
+[PASS] phase_at(0) raises: zero does not exist 
+[PASS] coherence threshold is 0.5618 
+[PASS] intact fit record measures coherence 1.0 and is coherent 
+[PASS] dispatch inside the 356 
+[PASS] dynamic: identical payload lands at a new address, both resolve 
+[PASS] cross-process: adopted RNG continues the sequence (Schrage-expected next) got 470211272 want 470211272; 
+[PASS] cross-process: fit record resolves in the child (Norris c1) 
+[PASS] cross-process: live agreement holds in the child 
+
+43/43 checks passed

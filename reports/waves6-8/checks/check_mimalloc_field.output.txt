@@ -1,0 +1,36 @@
+[PASS] bin_of(0)==1, bin_of(1)==1, bin_of(8)==1 
+[PASS] bin_of(9)==2 (16B), bin_of(64)==8 (64B) 
+[PASS] bin_of(65)==9, block 80 
+[PASS] bin_of(100)==11, usable 112 
+[PASS] bin_of(128)==12, usable 128 
+[PASS] bin_of(129)==13, usable 160 
+[PASS] bin_of(1024)==24, usable 1024 
+[PASS] bin_of(1025)==25, usable 1280 
+[PASS] bin_of(81920)==49, usable 81920 
+[PASS] bin_of(81921)==MI_BIN_HUGE (default config threshold) 
+[PASS] huge has no class size, usable == request 
+[PASS] bin FULL (74) is not a size class 
+[PASS] formula reproduces QNULL table for bins 1..49 
+[PASS] page kinds at the config boundaries 
+[PASS] blocks per small page: 8B -> 8192, 1024B -> 64 
+[PASS] blocks per page 112B == 585, waste 16 
+[PASS] blocks per medium page: 16384B -> 32, 81920B -> 6 
+[PASS] blocks per large page at 524288B == 8 
+[PASS] singleton page holds exactly 1 block 
+[PASS] arena slices counted up, chunk = 512 slices = 32 MiB 
+[PASS] zero slice count refused 
+[PASS] alloc headers carry upstream arithmetic 
+[PASS] payload resolves byte-identical 
+[PASS] free lands a release record, nothing deleted 
+[PASS] released slot reused for the same bin 
+[PASS] stats accounting by hand {'live': 3, 'requested_bytes': 1200, 'block_bytes': 1248, 'internal_waste_bytes': 48, 'pages_implied': 2, 'free_slots': {11: 0}, 'per_bin': {11: 2, 24: 1}}
+[PASS] double free raises (no silent null) 
+[PASS] zero-length allocation refused 
+[PASS] address is 256-bit hex 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] dispatch inside the 356 
+[PASS] waveform round-trip, never zero phase 
+[PASS] coherence intact == 1.0 and above threshold 
+[PASS] cross-process persistence gate 
+
+34/34 PASS

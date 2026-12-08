@@ -1,0 +1,45 @@
+[PASS] documented parameters 16000/400/160/30 
+[PASS] n_fft bins 201, pads 480000/200 
+[PASS] hz_to_mel(0) == 0 
+[PASS] hz_to_mel(700) == 781.1728387480312 
+[PASS] hz_to_mel(1000) == 999.9855371396244 
+[PASS] hz_to_mel(8000) == 2840.023046708319 
+[PASS] mel_to_hz round-trips 700 
+[PASS] mel_to_hz round-trips 4000 
+[PASS] hz_to_mel rejects negative 
+[PASS] filterbank has n_mel+2 = 82 points 
+[PASS] filterbank endpoints 0 Hz / 8000 Hz 
+[PASS] filterbank point 1 == 22.1200657269 Hz 
+[PASS] filterbank point 40 == 1729.70171269 Hz 
+[PASS] 80 centre frequencies, last == 7733.50058950 Hz 
+[PASS] filter weight 1.0 at band 1 centre 
+[PASS] filter weight 0.0 outside band 1 (at 8000 Hz) 
+[PASS] fft bin frequencies 40 Hz steps 
+[PASS] hann window 0 / 0.5 / 1 at 0 / 100 / 200 
+[PASS] mel frames: 1s=99, 2s=199, 0.5s=49, 30s=2999 
+[PASS] padded frames: 1s=3100, 30s=6000 
+[PASS] frame starts step by hop 160 
+[PASS] chunks: 30s=1, 31s=2 
+[PASS] centisecond conversions 
+[PASS] empty audio refused (no zero-length landing) 
+[PASS] audio round-trips (float32 body) 
+[PASS] describe_audio framing record for 1 s 
+[PASS] segment record round-trips 
+[PASS] token record round-trips 
+[PASS] segment with t1 < t0 refused 
+[PASS] language table: 100 entries, max id 99 
+[PASS] lang_id en/de/fr/ja/haw/yue 
+[PASS] lang_id unknown == -1 (stock contract) 
+[PASS] lang_str / lang_str_full 
+[PASS] lang_str unknown is None 
+[PASS] special tokens verbatim 
+[PASS] language token id = SOT+1+id (de=50260, en=50258) 
+[PASS] address is 256-bit hex 
+[PASS] dynamic addressing: verify_address recomputes live 
+[PASS] dispatch inside the 356 
+[PASS] waveform round-trip 
+[PASS] waveform never rests at zero phase 
+[PASS] coherence intact == 1.0 and above threshold 
+[PASS] cross-process persistence gate 
+
+43/43 PASS

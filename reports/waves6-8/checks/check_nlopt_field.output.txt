@@ -1,0 +1,46 @@
+PASS  1  dispatch table has 44 entries (NLOPT_NUM_ALGORITHMS)
+PASS  2  first entry is GN_DIRECT
+PASS  3  last entry is GN_AGS
+PASS  4  LD_MMA at 0-based index 24
+PASS  5  LN_NELDERMEAD at 0-based index 28
+PASS  6  15 gradient-based entries (hand count)
+PASS  7  21 derivative-free entries (hand count)
+PASS  8  8 meta entries needing a sub-algorithm (hand count)
+PASS  9  exactly the two ported algorithms are marked ported
+PASS 10  table indices start at 1 (no zero state)
+PASS 11  NM bowl: x within 1e-5 of hand minimum (1,-2)
+PASS 12  NM bowl: minf < 1e-9 (hand minimum value 0)
+PASS 13  NM bowl: result is XTOL or FTOL
+PASS 14  NM bowl: first landed iterate is (0,0) with f=9 (hand)
+PASS 15  NM bowl: second simplex point (1,0) with f=8 (hand)
+PASS 16  NM bowl: third simplex point (1,1) with f=18 (hand, via stock's mid-construction incumbent update)
+PASS 17  NM bowl: eval records are numbered from 1 (no zero state)
+PASS 18  NM bowl: one landed iterate per evaluation
+PASS 19  NM bounded: minimum at bound x=2 (hand)
+PASS 20  NM bounded: minf = 1 (hand)
+PASS 21  NM maxeval=10 stops at 10 evals with MAXEVAL_REACHED
+PASS 22  MMA dual: xcur matches hand dx -2/(3+sqrt(5))
+PASS 23  MMA dual: gval matches hand approximant value
+PASS 24  MMA dual: gval equals dx for this fixture (hand identity)
+PASS 25  MMA dual: wval = 0.5*dx^2/(1-dx^2) (hand)
+PASS 26  MMA quad: x within 1e-4 of hand minimum (1,-2)
+PASS 27  MMA quad: minf < 1e-7 (hand minimum value 0)
+PASS 28  tutorial: hand optimum (1/3, 8/27) makes both constraints exactly 0
+PASS 29  tutorial: minf within 2e-6 of documented sqrt(8/27)
+PASS 30  tutorial: x within 1e-5 of documented (1/3, 8/27)
+PASS 31  tutorial: constraints satisfied to 1e-5 at the answer
+PASS 32  tutorial: converged (FTOL or XTOL)
+PASS 33  tutorial stopval: documented threshold sqrt(8/27)+1e-3 reached
+PASS 34  result address verifies by live agreement
+PASS 35  result payload coherence is 1.0 (intact)
+PASS 36  result is coherent vs the 0.5618 threshold
+PASS 37  dispatch lands inside the 356 units
+PASS 38  identical problem lands at a new dynamic address
+PASS 39  waveform trace: first bit is 1 (first eval improves)
+PASS 40  waveform trace: one bit per evaluation
+PASS 41  waveform trace: no zero phase anywhere
+PASS 42  waveform trace: phase_at(0) refuses (zero does not exist)
+PASS 43  persistence gate: child process resolves the tutorial result
+PASS 44  persistence gate: child re-derives live agreement + coherence 1.0
+
+44/44 PASS
