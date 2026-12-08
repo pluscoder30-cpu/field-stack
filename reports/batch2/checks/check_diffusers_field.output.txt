@@ -1,0 +1,27 @@
+check_diffusers_field.py — run 2026-12-07T19:32:36Z, python3, exit 0
+Corrections during this run: none — all expectations passed on the first run.
+---
+[PASS] linear beta schedule endpoints 0.0001 .. 0.02
+[PASS] linear beta schedule midpoint 
+[PASS] alphas_cumprod matches hand cumprod 
+[PASS] DDPM t=0 prev_sample = predicted x0 (hand-computed) [[ 0.49902495 -0.2520126 ]]
+[PASS] DDPM t=0 pred_original_sample (hand-computed) 
+[PASS] DDPM outputs are FieldTensors with 64-hex addresses 
+[PASS] DDPM t=1 prev_sample with noise (hand-computed) [[ 0.49880372 -0.26656768]]
+[PASS] DDPM add_noise (hand-computed) 
+[PASS] DDIM eta=0 prev_sample (hand-computed) [[ 0.5016222  -0.26796438]]
+[PASS] DDIM pred_original_sample (hand-computed) 
+[PASS] DDIM eta=1 prev_sample with noise (hand-computed) [[ 0.53849528 -0.37654286]]
+[PASS] FieldTensor round-trip 
+[PASS] FieldTensor address is 64-hex 5803468a35ec88a2…
+[PASS] dispatch within 356 units {'unit': 350, 'kind': 'field_aux', 'of_total': 356}
+[PASS] placement resolves named payload 
+[PASS] placement resolves by address 
+[PASS] placement addresses are 64-hex 
+[PASS] placement dispatch within 356 
+[PASS] placement API has no device parameter ['address', 'name', 'payload', 'tensor']
+[PASS] persistence gate: second process resolves same address field-persistence-check
+scheduler-state
+[PASS] address spacing accounting runs 
+
+RESULT: ALL PASS

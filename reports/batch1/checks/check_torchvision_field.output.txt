@@ -1,0 +1,28 @@
+[PASS] xyxy->cxcywh 
+[PASS] xyxy->xywh 
+[PASS] convert round-trip 
+[PASS] result is a FieldTensor with an address 69cede484fa3d039…
+[PASS] box_area 
+[PASS] box_iou overlap = 25/175 [[0.14285714]]
+[PASS] box_iou identical = 1 
+[PASS] giou disjoint = -(9-2)/9 [[-0.77777778]]
+[PASS] giou identical = 1 
+[PASS] diou identical = 1 
+[PASS] ciou identical = 1 
+[PASS] giou loss identical boxes = 0 [0.]
+[PASS] nms keeps [0, 2] [0 2]
+[PASS] batched_nms: overlapping box of another class survives [0 1 2]
+[PASS] batched_nms: same-class overlap still suppressed [0 2]
+[PASS] remove_small_boxes 
+[PASS] clip_boxes_to_image 
+[PASS] masks_to_boxes 
+[PASS] sigmoid_focal_loss value 0.043322 vs 0.043322
+[PASS] focal loss sum reduction 
+[PASS] horizontal_flip 
+[PASS] vertical_flip 
+[PASS] resize nearest 2x blocks 
+[PASS] center_crop 
+[PASS] pad shape+corner 
+[PASS] dispatch across 356 field units {'unit': 190, 'kind': 'field_aux', 'of_total': 356}
+
+RESULT: ALL PASS

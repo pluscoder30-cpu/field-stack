@@ -1,0 +1,55 @@
+CORRECTION RECORD: first run failed on a path-depth bug in the check script itself (package path needed three '..' segments at batch2 depth, in the main insert and the persistence child insert). Library code was unchanged; check script fixed and re-run below.
+
+[PASS] creation shape (2, 3)
+[PASS] creation dtype int inference int64
+[PASS] creation tolist 
+[PASS] float inference float64
+[PASS] mixed int/float promotes 
+[PASS] ndim/size 
+[PASS] zeros 
+[PASS] ones 
+[PASS] full 
+[PASS] ragged raises 
+[PASS] add same-shape 
+[PASS] sub same-shape 
+[PASS] mul same-shape 
+[PASS] scalar mul broadcast 
+[PASS] scalar rsub broadcast 
+[PASS] scalar add broadcast 
+[PASS] div gives float float64
+[PASS] shape mismatch raises 
+[PASS] matmul 2x3@3x2 [[58, 64], [139, 154]]
+[PASS] matmul shape 
+[PASS] matmul mismatch raises 
+[PASS] sum all 21
+[PASS] mean all 
+[PASS] max all 
+[PASS] min all 
+[PASS] sum axis=0 
+[PASS] sum axis=1 
+[PASS] mean axis=0 
+[PASS] mean axis=1 
+[PASS] max axis=1 
+[PASS] min axis=0 
+[PASS] reshape 
+[PASS] reshape -1 
+[PASS] reshape bad raises 
+[PASS] transpose values [[1, 4], [2, 5], [3, 6]]
+[PASS] transpose shape 
+[PASS] T property 
+[PASS] 1-D int index 
+[PASS] 1-D negative index 
+[PASS] 1-D slice 
+[PASS] 1-D slice step 
+[PASS] 2-D scalar index 
+[PASS] 2-D row index 
+[PASS] 2-D column slice 
+[PASS] 2-D block slice 
+[PASS] index out of bounds raises 
+[PASS] field address is 256-bit hex b6fe0e8e5384d4f7…
+[PASS] dispatch resolves within the 356 {'unit': 122, 'kind': 'field_aux', 'of_total': 356}
+[PASS] each array lands its own address 
+[PASS] persistence gate: fresh process resolves same address unchanged [[1, 2, 3], [4, 5, 6]]
+int64 (2, 3)
+
+RESULT: ALL PASS

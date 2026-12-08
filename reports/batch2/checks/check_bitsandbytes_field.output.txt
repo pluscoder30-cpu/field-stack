@@ -1,0 +1,43 @@
+# CORRECTION RECORD (batch-1 precedent): the first run failed one check —
+# "odd-length 4-bit payload packs to 4 bytes and keeps shape". The CODE was
+# wrong, not the expectation: quant.py padded the flattened input to a whole
+# number of blocks before coding, so a 7-element array at blocksize 64
+# produced 64 codes / 32 packed bytes instead of the stock storage layout
+# (codes only for real elements; a 4-bit payload is ceil(n/2) bytes, the
+# last block partial). Fixed by coding per real block slice with no padding
+# in both the 8-bit and 4-bit paths; re-run below is 31/31 PASS.
+#
+[PASS] dynamic map has 256 sorted entries 
+[PASS] dynamic map[127] is exact zero 
+[PASS] dynamic map[255] is exact 1.0 
+[PASS] dynamic map[0] is -0.99296875 -0.992968738079071
+[PASS] dynamic map[219] is 0.50078125 0.500781238079071
+[PASS] dynamic map[53] is -0.24765625 -0.24765624105930328
+[PASS] dynamic map widest spacing is 0.0140625 0.01406252384185791
+[PASS] 8-bit absmax of known vector [1.0]
+[PASS] 8-bit codes of known vector [127, 219, 53, 255]
+[PASS] 8-bit dequant of known vector [0.0, 0.500781238079071, -0.24765624105930328, 1.0]
+[PASS] 8-bit round-trip error <= absmax*0.00703125 per block max err 0.025087, worst bound 0.012046
+[PASS] NF4 codes of hand-picked vector [7, 12, 0, 10]
+[PASS] NF4 packed bytes are 0x7C 0x0A ['0x7c', '0xa']
+[PASS] NF4 absmax of hand-picked vector 
+[PASS] NF4 dequant of hand-picked vector [0.0, 0.44070982933044434, -1.0, 0.24611230194568634]
+[PASS] NF4 codebook zero at index 7, endpoints exact 
+[PASS] FP4 codes of exact-value vector [3, 5, 15, 0]
+[PASS] FP4 packed bytes are 0x35 0xF0 ['0x35', '0xf0']
+[PASS] FP4 round-trip of exact values is exact [1.0, 0.5, -0.25, 0.0]
+[PASS] FP4 codebook is the stock table / 12 
+[PASS] pack [1,2] -> 0x12, [10,11] -> 0xAB 
+[PASS] unpack inverts pack on odd count 
+[PASS] odd-length 4-bit payload packs to 4 bytes and keeps shape 
+[PASS] 10 values / blocksize 4 -> 3 blocks, shape kept 
+[PASS] all-zero block dequantizes to zeros, no NaN 
+[PASS] field address is 256-bit hex 94f2fc851f98192f…
+[PASS] dispatch resolves within the 356 field units {'unit': 1, 'kind': 'field_gpu', 'of_total': 356}
+[PASS] registry entry carries the landing name 
+[PASS] payload resolved from field dequantizes to the same values [0.0, 0.44070982933044434, -1.0, 0.24611230194568634]
+[PASS] quantization state survives the field round-trip 
+[PASS] persistence gate: second process resolves and dequantizes [0.0, 0.44071, -1.0, 0.246112]
+nf4-check
+
+RESULT: ALL PASS

@@ -1,0 +1,19 @@
+[PASS] round-trip keys ['embedding', 'flag', 'half', 'ids']
+[PASS] round-trip values embedding dtype float32 vs float32
+[PASS] round-trip values ids dtype int64 vs int64
+[PASS] round-trip values half dtype float16 vs float16
+[PASS] round-trip values flag dtype bool vs bool
+[PASS] spec parser: metadata 
+[PASS] spec parser: payload bytes match originals 
+[PASS] hand-built stock file reads [ 3.25 -1.5 ]
+[PASS] save_file/load_file 
+[PASS] safe_open keys 
+[PASS] safe_open metadata 
+[PASS] safe_open slice shape 
+[PASS] safe_open slice values 
+[PASS] field address is 256-bit hex 9f7b963800daa5cd…
+[PASS] persistence gate: second process resolves same address field-persistence-check
+weights
+[PASS] dispatch resolves to a field unit {'unit': 336, 'kind': 'field_aux', 'of_total': 356}
+
+RESULT: ALL PASS

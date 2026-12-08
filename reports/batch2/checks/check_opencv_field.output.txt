@@ -1,0 +1,28 @@
+Batch-2 checks — opencv-field. Corrections on the record: none (all expectations passed on the first run).
+Command: python3 reports/batch2/checks/check_opencv_field.py
+---
+[PASS] cvtColor shape/dtype (1, 5)
+[PASS] grayscale blue/green/red = 29/150/76 [ 29 150  76 255   0]
+[PASS] grayscale white/black = 255/0 [ 29 150  76 255   0]
+[PASS] resize nearest 2x blocks [[1, 1, 2, 2], [1, 1, 2, 2], [3, 3, 4, 4], [3, 3, 4, 4]]
+[PASS] resize bilinear midpoint = 139 [[0, 50, 100], [100, 139, 178], [200, 228, 255]]
+[PASS] resize bilinear corner = 0 [[0, 50, 100], [100, 139, 178], [200, 228, 255]]
+[PASS] threshold boundary: ==thresh -> 0, thresh+1 -> maxval [  0   0 255]
+[PASS] sobel dtype int16 for uint8 input int16
+[PASS] sobel Gx step edge = [0, 1020, 1020, 0] per row [[0, 1020, 1020, 0], [0, 1020, 1020, 0], [0, 1020, 1020, 0], [0, 1020, 1020, 0]]
+[PASS] sobel Gy on vertical step = 0 
+[PASS] add saturates at 255 [255  60 120]
+[PASS] subtract saturates at 0 [100   0   0]
+[PASS] absdiff [100  40   0]
+[PASS] blur of constant image (3x3) returns the constant 
+[PASS] blur of constant image (5x5) returns the constant 
+[PASS] blur impulse centre block = [[1,2,1],[2,4,2],[1,2,1]] [[0, 0, 0, 0, 0], [0, 1, 2, 1, 0], [0, 2, 4, 2, 0], [0, 1, 2, 1, 0], [0, 0, 0, 0, 0]]
+[PASS] image payload round-trip by address 
+[PASS] resolve(address) returns the exact payload bytes 
+[PASS] address is 64-hex (256-bit) 8dac15842128fedf…
+[PASS] dispatch within 356 field units {'unit': 184, 'kind': 'field_aux', 'of_total': 356}
+[PASS] op results are FieldImages with addresses 
+[PASS] persistence gate: second process resolves same address field-persistence-check
+img-payload
+
+RESULT: ALL PASS

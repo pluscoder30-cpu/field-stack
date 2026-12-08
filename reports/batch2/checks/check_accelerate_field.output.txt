@@ -1,0 +1,22 @@
+[PASS] compute_payload_sizes hand-computed {'embedding': 128, 'ids': 96, 'scale': 24}
+[PASS] placement holds every payload 
+[PASS] round-trip embedding 
+[PASS] round-trip ids 
+[PASS] round-trip scale 
+[PASS] placement map covers every payload 
+[PASS] address format embedding 60e01e562af4db8c…
+[PASS] dispatch embedding within 356 with correct class unit=10 kind=field_core
+[PASS] address format ids b4c261f90c86a631…
+[PASS] dispatch ids within 356 with correct class unit=325 kind=field_aux
+[PASS] address format scale cfbeae6ac3290eae…
+[PASS] dispatch scale within 356 with correct class unit=294 kind=field_aux
+[PASS] group_by_unit partitions all names 
+[PASS] infer_field_placement map resolves every payload to its unit 
+[PASS] infer_field_placement round-trip 
+[PASS] find_tied_payloads groups identical payloads only [['layer.weight', 'layer.weight_tied']]
+[PASS] no 'device' parameter in any placement API FieldPlacement.place, FieldPlacement.place_state_dict, FieldAccelerator.prepare, infer_field_placement
+[PASS] persistence gate: fresh process resolves saved state unchanged [1.5, -2.25, 3.0]
+66
+(4, 8)
+
+RESULT: ALL PASS
