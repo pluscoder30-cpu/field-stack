@@ -1,0 +1,41 @@
+[PASS] forced chain is SAT with the unique hand model a=b=c=True {'a': True, 'b': True, 'c': True}
+[PASS] forced chain needs 0 decisions (pure unit propagation) 0
+[PASS] (a),(~a) is UNSAT (hand) 
+[PASS] pigeonhole instance has 9 clauses (3 + 2*3, hand count) 9
+[PASS] pigeonhole 3 pigeons / 2 holes is UNSAT (classic hand result) decisions=1
+[PASS] single clause (a|b): SAT, first decision a=True satisfies it, 1 decision 
+[PASS] random 3-SAT batch (12 instances, 5 vars): field DPLL agrees with brute-force enumeration computed in this script on every instance 
+[PASS] every SAT model from the batch satisfies its clauses under this script's own evaluator 
+[PASS] identical clause lands at a NEW dynamic address 
+[PASS] both clause addresses resolve to the same clause record 
+[PASS] clause address is 256-bit hex 
+[PASS] live agreement: verify_address on clause and solver state 
+[PASS] dispatch inside the 356 
+[PASS] phase_at(0) raises: zero does not exist 
+[PASS] decision trace landed on the waveform and decodes back to the trace bits [1]
+[PASS] hash-consing: building f(a) twice yields the same term (identity by structure) 
+[PASS] rebuilding var a does not create a new term record 
+[PASS] rebuilding an existing term adds no record 
+[PASS] f(a) and f(b) are distinct and NOT congruent before any merge 
+[PASS] g(f(a)) and g(f(b)) are NOT congruent before the merge either 
+[PASS] after merging a~b: f(a) ~ f(b) by congruence closure 
+[PASS] congruence lifts through the parent: g(f(a)) ~ g(f(b)) 
+[PASS] f(c) stays outside the class until c merges 
+[PASS] transitivity: after b~c, f(a) ~ f(c) 
+[PASS] distinct constants are not congruent 
+[PASS] the same constant built twice is the same term 
+[PASS] x+y=4, x-y=2 has the unique hand solution x=3, y=1 {'y': 1, 'x': 3}
+[PASS] x>=1, y>=1, x+y<=1 is UNSAT (hand: 1+1 > 1) 
+[PASS] 2x=3, 0<=x<=5 is UNSAT over integers (SAT over rationals at x=3/2: integer tightening decides it) 
+[PASS] x+y<=5, x-y>=1, x,y>=0 is SAT and the witness satisfies every constraint by substitution in this script {'y': 0, 'x': 1}
+[PASS] the LIA witness is integral 
+[PASS] unbounded LIA variable is refused (outside the slice's contract) 
+[PASS] empty bound interval raises 
+[PASS] coherence threshold is 0.5618 
+[PASS] intact solver state measures coherence 1.0 and is coherent 
+[PASS] cross-process: adopted solver re-decides the pigeonhole UNSAT 
+[PASS] cross-process: adopted solver reproduces the LIA witness x=3, y=1 
+[PASS] cross-process: live agreement holds in the child 
+[PASS] cross-process (in-parent record): merged f(a) ~ f(b) in the adopted state 
+
+39/39 checks passed

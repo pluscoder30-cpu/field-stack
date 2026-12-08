@@ -1,0 +1,74 @@
+[PASS] frame short b'HELLO' 
+[PASS] frame MORE b'AB' 
+[PASS] frame COMMAND empty 
+[PASS] frame 255 stays short 
+[PASS] frame 256 goes long 
+[PASS] frame 300 long length 0x12c 
+[PASS] decode two frames 
+[PASS] decode long frame 
+[PASS] reserved flag bits raise 
+[PASS] truncated body raises 
+[PASS] greeting NULL/3.1/client byte-exact 
+[PASS] greeting parse 
+[PASS] greeting CURVE server fields 
+[PASS] greeting wrong size raises 
+[PASS] greeting bad signature raises 
+[PASS] mechanism name too long raises 
+[PASS] READY body byte-exact 
+[PASS] READY frame byte-exact 
+[PASS] READY parse 
+[PASS] READY without identity (REP) 
+[PASS] READY identity for PUB raises 
+[PASS] READY bad prefix raises 
+[PASS] multipart wire byte-exact 
+[PASS] multipart decode round-trip 
+[PASS] multipart unterminated raises 
+[PASS] multipart non-final without MORE raises 
+[PASS] landed message frames round-trip 
+[PASS] landed message wire bytes 
+[PASS] message address is 256-bit hex 
+[PASS] dispatch within 356 
+[PASS] auto routing id 1 
+[PASS] auto routing id 256 
+[PASS] router wrap prepends id 
+[PASS] router unwrap strips id 
+[PASS] req starts idle 
+[PASS] req request frames = [delim, body] 
+[PASS] req awaiting after send 
+[PASS] req strict: second request raises 
+[PASS] req state restored from address 
+[PASS] rep reply before request raises 
+[PASS] rep delivers body only 
+[PASS] rep reply = saved envelope + body 
+[PASS] router strips rid on the way back 
+[PASS] req delivers reply body 
+[PASS] rep request without delimiter raises 
+[PASS] req reply without delimiter raises 
+[PASS] trie add new 
+[PASS] trie add duplicate is not new 
+[PASS] trie check abc (ab/a/empty all prefix) 
+[PASS] trie check banana (b prefix) 
+[PASS] trie check anything (empty subscription) 
+[PASS] trie no match 
+[PASS] trie subscription longer than data: no match 
+[PASS] trie exact topic matches 
+[PASS] trie empty data, no empty sub: no match 
+[PASS] trie remove last ref 
+[PASS] trie remove again: nothing removed 
+[PASS] trie refcount: one remove keeps subscription 
+[PASS] trie refcount: second remove drops it 
+[PASS] pub rain goes to alice+bob+carol 
+[PASS] pub sports goes to carol+dave 
+[PASS] pub news goes to carol only 
+[PASS] pub after carol unsubscribes: nobody 
+[PASS] dynamic addressing: same payload, new address 
+[PASS] verify_address live agreement 
+[PASS] waveform round-trip 
+[PASS] waveform no zero phase 
+[PASS] coherence intact == 1.0 
+[PASS] coherence threshold is 0.5618 
+[PASS] persistence gate cross-process c40eced1e65e835c22f93ab2168f0eb82db00c9b0a6c4aa8aa81278619ce18b9
+True
+[b'', b'hello', b'world']
+
+RESULT: ALL PASS
