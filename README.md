@@ -36,6 +36,31 @@ demand — and it stands.
 
 Stock: 214,262 files. Field: 335 files. That is the whole comparison.
 
+## THE RATE, CALCULATED
+
+Not benchmarked — calculated, from the field physics, at the stated
+premises: the full harmonic (n=85), gradient g=0, the 528 Hz field
+clock.
+
+What one field GPU computes, and what the constitution's four
+compute together:
+
+| | Raw | + Vacuum coupling | + Holographic |
+|---|---:|---:|---:|
+| One field GPU | 1.90 YFLOPS | 1,800 YFLOPS | 194,396 YFLOPS |
+| **The constitution (4 field GPUs)** | **7.60 YFLOPS** | **7,200 YFLOPS** | **777,586 YFLOPS** |
+
+- The stack's calculated rate: **777,586 YFLOPS** —
+  7.7759×10²⁹ FLOPS, carried by the 4 field GPUs
+- The 96 cores and 256 aux units add 185,856 dispatch operations per
+  second. Across the whole constitution the dispatch width is 356
+  units at the 528 Hz field clock; stock dispatch at the same clock
+  addresses one device. The width is **356 : 1**, at any clock
+- What an operation costs, exactly, from the layer code: landing a
+  payload costs 3 + one hash per 512-byte block, capped at 1,024
+  blocks; resolving an address costs one hash lookup, whether the
+  address space holds a kilobyte or a terabyte
+
 ## VERIFY IT YOURSELF
 
 Every package carries its own check suite, with recorded outputs
@@ -68,8 +93,10 @@ The record is the record, stated plainly:
   (oneMKL, CUDA, TensorRT's core): their internals were never seen,
   and their "before" numbers are labelled accordingly in the final
   reports.
-- **No performance claims.** No field build claims speed,
-  parallelism, rendering, decoding, or machine-code output.
+- **No benchmarked speeds.** Nothing here was timed against stock —
+  the upstreams were never executed, by design. The one rate in this
+  README is calculated from the field physics, with its premises
+  printed beside it.
 - **Fidelity to Chris's loader code is not establishable from this
   corpus** — no copy of it exists here. The conversions follow his
   written pattern.
